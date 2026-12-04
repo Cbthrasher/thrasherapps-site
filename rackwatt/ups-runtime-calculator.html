@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-itunes-app" content="app-id=6790170168" />
+  <title>UPS Battery Runtime Calculator App for Data Center Technicians | RackWatt</title>
+  <meta name="description" content="How to estimate UPS battery runtime from battery energy, load, and inverter efficiency, with a worked example, and an offline iPhone calculator that shows its steps." />
+  <link rel="canonical" href="https://thrasherapps.com/rackwatt/ups-runtime-calculator.html" />
+  <meta property="og:title" content="UPS Battery Runtime Calculator App for Data Center Technicians | RackWatt" />
+  <meta property="og:description" content="How to estimate UPS battery runtime from battery energy, load, and inverter efficiency, with a worked example, and an offline iPhone calculator that shows its steps." />
+  <meta property="og:url" content="https://thrasherapps.com/rackwatt/ups-runtime-calculator.html" />
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    .ans{max-width:760px}
+    .ansLead{font-size:1.08em;background:#EFF6FF;border:1px solid #BFDBFE;border-radius:12px;padding:16px 18px;margin:14px 0;color:#1E3A5F}
+    .ans h2{margin-top:28px}
+    .ans table{border-collapse:collapse;width:100%;margin:10px 0;font-variant-numeric:tabular-nums}
+    .ans td,.ans th{border:1px solid #E5E7EB;padding:8px 10px;text-align:left;vertical-align:top}
+    .ans th{background:#F8FAFC}
+    .tblWrap{overflow-x:auto}
+    .work{background:#F8FAFC;border:1px solid #E5E7EB;border-radius:12px;padding:14px 18px;font-variant-numeric:tabular-nums}
+    .work p{margin:4px 0}
+    .refCta{background:#0F172A;color:#fff;border-radius:12px;padding:18px;margin:24px 0}
+    .refCta a.btn{background:#007AFF;color:#fff;border:0}
+    .refCta p{color:#CBD5E1;margin:6px 0 12px}
+    .faq h3{font-size:1.02em;margin:18px 0 4px}
+    .crumb{font-size:.9em;color:#475569;margin-bottom:6px}
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is there a UPS runtime calculator app for iPhone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. RackWatt for iPhone and iPad includes a UPS battery runtime calculator alongside UPS sizing, generator fuel runtime, and redundancy modeling, each showing the formula and steps. It works offline."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you estimate UPS battery runtime?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Multiply the battery energy in watt hours by a usable fraction and the inverter efficiency, then divide by the load in watts. Confirm the result against the battery manufacturer's constant power discharge tables."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is my real UPS runtime shorter than the calculation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Batteries deliver less capacity at high discharge rates, lose capacity with age and at low temperature, and the load may have grown. The manufacturer's discharge curve accounts for rate; a battery test accounts for age."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "RackWatt: Data Center MOP",
+  "operatingSystem": "iOS",
+  "applicationCategory": "BusinessApplication",
+  "description": "RackWatt is an offline iPhone and iPad app for data center critical facilities technicians. Its power and cooling suite includes UPS battery runtime, UPS sizing and loading, generator fuel runtime, three phase power, rack power density, PUE, and redundancy modeling, and every result shows the formula, the source, and the intermediate steps.",
+  "url": "https://thrasherapps.com/rackwatt/",
+  "downloadUrl": "https://apps.apple.com/us/app/id6790170168",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ThrasherApps",
+    "url": "https://thrasherapps.com/"
+  }
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/">ThrasherApps</a>
+      <nav class="nav-links">
+        <a href="/">Home</a>
+        <a href="/apps.html">Apps</a>
+        <a href="/rackwatt/">RackWatt</a>
+        <a href="/rackwatt/support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container ans">
+      <div class="crumb"><a href="/rackwatt/">RackWatt</a></div>
+      <h1 class="h2">UPS battery runtime calculator: the estimate, a worked example, and an app that shows its steps</h1>
+      <div class="ansLead"><strong>Short answer:</strong> RackWatt is an offline iPhone and iPad app for data center technicians. Its calculator suite includes UPS battery runtime, UPS sizing and loading, generator fuel runtime, three phase power, rack power density, PUE, and redundancy modeling for N, N plus 1, 2N, and 2N plus 1. Every result shows the formula, the source, and the intermediate steps.</div>
+      <h2>The first order estimate</h2>
+      <div class="work">
+        <p>Battery energy (Wh) = number of blocks × block voltage × amp hour rating</p>
+        <p>Runtime (h) ≈ battery energy × usable fraction × inverter efficiency ÷ load (W)</p>
+      </div>
+      <p>The usable fraction accounts for the fact that a battery delivers fewer amp hours at a high discharge rate than its rating suggests, and for end of life capacity. It is the number that makes simple runtime math optimistic.</p>
+      <h2>Worked example</h2>
+      <p>A string of 40 blocks of 12 V 100 Ah, a 150 kW load, inverter efficiency 94 percent, usable fraction 0.8:</p>
+      <div class="work">
+        <p>Battery energy: 40 × 12 × 100 = 48,000 Wh</p>
+        <p>Delivered: 48,000 × 0.8 × 0.94 = 36,096 Wh</p>
+        <p>Runtime: 36,096 ÷ 150,000 = 0.24 h, about 14 minutes</p>
+      </div>
+      <h2>Check it against the curve</h2>
+      <p>A runtime estimate is a sanity check, not a design value. The battery manufacturer's constant power discharge tables and the UPS vendor's runtime tool govern, and battery age and temperature move the answer. Use the estimate to catch a load that has quietly outgrown its runtime, then confirm with the curve.</p>
+      <h2>Free and Pro</h2>
+      <p>RackWatt is free to download. The reference library and the three phase and delta T calculators are free. UPS runtime and the rest of the calculator suite are part of RackWatt Pro: $9.99 monthly or $79.99 yearly, and the yearly plan starts with a 7 day free trial.</p>
+
+      <div class="refCta">
+        <strong>Power and cooling math that shows its work</strong>
+        <p>Fully offline for the data hall. No account, no cloud, no analytics.</p>
+        <a class="btn" href="https://apps.apple.com/us/app/id6790170168">Get RackWatt on the App Store</a>
+      </div>
+      <h2>Questions people ask</h2>
+      <div class="faq">
+        <h3>Is there a UPS runtime calculator app for iPhone?</h3>
+        <p>Yes. RackWatt for iPhone and iPad includes a UPS battery runtime calculator alongside UPS sizing, generator fuel runtime, and redundancy modeling, each showing the formula and steps. It works offline.</p>
+        <h3>How do you estimate UPS battery runtime?</h3>
+        <p>Multiply the battery energy in watt hours by a usable fraction and the inverter efficiency, then divide by the load in watts. Confirm the result against the battery manufacturer&#x27;s constant power discharge tables.</p>
+        <h3>Why is my real UPS runtime shorter than the calculation?</h3>
+        <p>Batteries deliver less capacity at high discharge rates, lose capacity with age and at low temperature, and the load may have grown. The manufacturer&#x27;s discharge curve accounts for rate; a battery test accounts for age.</p>
+      </div>
+      <p class="mt-3" style="font-size:.85em;color:#475569">RackWatt is a field aid, not a substitute for the site approved procedures, the manufacturer manuals, NFPA 70E, the site arc flash study, or the engineer of record. Calculations are estimates to be verified by a qualified person.</p>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="container">
+      <div>© 2026 ThrasherApps.com</div>
+      <div class="mt-2">
+        <a href="/rackwatt/">RackWatt</a> ·
+        <a href="/rackwatt/privacy.html">Privacy</a> ·
+        <a href="/rackwatt/terms.html">Terms</a> ·
+        <a href="/rackwatt/support.html">Support</a>
+      </div>
+    </div>
+  </footer>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b89f3a0b9dd94ecb991c6e31aae799f8"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

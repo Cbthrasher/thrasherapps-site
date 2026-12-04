@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-itunes-app" content="app-id=6787932579" />
+  <title>NEC Solar Calculator App for iPhone: String Size, 690.8 and Voltage Drop | FieldWatt</title>
+  <meta name="description" content="Offline NEC solar calculators for iPhone: max and min string size (690.7), DC conductor sizing with the 156 percent rule (690.8), fuse checks (690.9), and voltage drop, each with worked steps." />
+  <link rel="canonical" href="https://thrasherapps.com/fieldwatt/nec-solar-calculator.html" />
+  <meta property="og:title" content="NEC Solar Calculator App for iPhone: String Size, 690.8 and Voltage Drop | FieldWatt" />
+  <meta property="og:description" content="Offline NEC solar calculators for iPhone: max and min string size (690.7), DC conductor sizing with the 156 percent rule (690.8), fuse checks (690.9), and voltage drop, each with worked steps." />
+  <meta property="og:url" content="https://thrasherapps.com/fieldwatt/nec-solar-calculator.html" />
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    .ans{max-width:760px}
+    .ansLead{font-size:1.08em;background:#EFF6FF;border:1px solid #BFDBFE;border-radius:12px;padding:16px 18px;margin:14px 0;color:#1E3A5F}
+    .ans h2{margin-top:28px}
+    .ans table{border-collapse:collapse;width:100%;margin:10px 0;font-variant-numeric:tabular-nums}
+    .ans td,.ans th{border:1px solid #E5E7EB;padding:8px 10px;text-align:left;vertical-align:top}
+    .ans th{background:#F8FAFC}
+    .tblWrap{overflow-x:auto}
+    .work{background:#F8FAFC;border:1px solid #E5E7EB;border-radius:12px;padding:14px 18px;font-variant-numeric:tabular-nums}
+    .work p{margin:4px 0}
+    .refCta{background:#0F172A;color:#fff;border-radius:12px;padding:18px;margin:24px 0}
+    .refCta a.btn{background:#007AFF;color:#fff;border:0}
+    .refCta p{color:#CBD5E1;margin:6px 0 12px}
+    .faq h3{font-size:1.02em;margin:18px 0 4px}
+    .crumb{font-size:.9em;color:#475569;margin-bottom:6px}
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is there an NEC solar calculator app for iPhone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. FieldWatt for iPhone and iPad calculates string size with temperature correction (NEC 690.7), DC conductor sizing with the 156 percent rule (690.8), fuse and OCPD checks (690.9), and voltage drop, showing the worked steps and the code citation. It works offline."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you calculate the maximum number of solar modules in a string?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Correct the module Voc to the lowest expected ambient temperature using its temperature coefficient, then divide the inverter or system voltage rating by the corrected Voc and round down."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the 156 percent rule in NEC 690.8?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PV source circuit current is taken as 125 percent of Isc, and conductors must carry 125 percent of that for continuous duty. 1.25 times 1.25 is 1.5625, so conductors are sized for about 156 percent of Isc before derates."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which NEC editions does FieldWatt support?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2017, 2020, 2023, and 2026. You pick the edition and every result cites it."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "FieldWatt: Solar PV Toolkit",
+  "operatingSystem": "iOS",
+  "applicationCategory": "BusinessApplication",
+  "description": "FieldWatt is an offline iPhone and iPad app for solar commissioning and O&M technicians. It calculates max and min string size with temperature correction (NEC 690.7), DC conductor sizing with the 156 percent rule and derates (690.8), fuse and OCPD checks (690.9), voltage drop, and insulation resistance thresholds, showing the formula and code citation for NEC 2017, 2020, 2023, or 2026.",
+  "url": "https://thrasherapps.com/fieldwatt/",
+  "downloadUrl": "https://apps.apple.com/us/app/id6787932579",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ThrasherApps",
+    "url": "https://thrasherapps.com/"
+  }
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/">ThrasherApps</a>
+      <nav class="nav-links">
+        <a href="/">Home</a>
+        <a href="/apps.html">Apps</a>
+        <a href="/fieldwatt/">FieldWatt</a>
+        <a href="/fieldwatt/support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container ans">
+      <div class="crumb"><a href="/fieldwatt/">FieldWatt</a></div>
+      <h1 class="h2">NEC solar calculator app for iPhone, with the worked steps</h1>
+      <div class="ansLead"><strong>Short answer:</strong> FieldWatt is an offline iPhone and iPad app for solar technicians. It calculates max and min string size with cold and hot temperature correction (NEC 690.7), DC conductor sizing with the 156 percent rule plus ambient and fill derates (690.8), fuse and OCPD checks (690.9), voltage drop for long runs, and insulation resistance pass thresholds. Every result shows the formula, the worked steps, and the citation for NEC 2017, 2020, 2023, or 2026.</div>
+      <h2>Max string size, NEC 690.7</h2>
+      <p>Module open circuit voltage rises as the module gets colder. The maximum system voltage is the string's Voc corrected to the lowest expected ambient temperature, and it must stay under the inverter and module voltage rating.</p>
+      <div class="work">
+        <p>Voc(cold) = Voc(STC) × [1 + (T(min) − 25 °C) × temperature coefficient of Voc]</p>
+        <p>Max modules per string = rating ÷ Voc(cold), rounded down</p>
+      </div>
+      <h2>Worked example</h2>
+      <p>Module Voc 49.5 V, temperature coefficient −0.28 percent per °C, record low −10 °C, 1500 V system:</p>
+      <div class="work">
+        <p>Voc(cold) = 49.5 × [1 + (−10 − 25) × (−0.0028)] = 49.5 × 1.098 = 54.35 V</p>
+        <p>Max modules = 1500 ÷ 54.35 = 27.6, so 27 modules</p>
+      </div>
+      <h2>DC conductor sizing, the 156 percent rule</h2>
+      <p>NEC 690.8 takes the maximum circuit current as 125 percent of Isc for irradiance above standard conditions, then requires the conductor to carry 125 percent of that for continuous duty: 1.25 × 1.25 = 1.56. For a module Isc of 13.9 A, the conductor must carry 13.9 × 1.56 = 21.7 A before ambient temperature and conduit fill derates are applied.</p>
+      <h2>Free and Pro</h2>
+      <p>FieldWatt is free to download. The free tier includes the full reference library with search, the voltage drop calculator, and unit conversions. String sizing, conductor sizing, fuse checks, insulation resistance, performance ratio, and the commissioning Voc and Isc checks are part of FieldWatt Pro, which has a 7 day free trial on the annual plan.</p>
+
+      <div class="refCta">
+        <strong>Built for plants with no cell signal</strong>
+        <p>Every calculator, reference, and form ships inside the app. No account, no ads, no analytics.</p>
+        <a class="btn" href="https://apps.apple.com/us/app/id6787932579">Get FieldWatt on the App Store</a>
+      </div>
+      <h2>Questions people ask</h2>
+      <div class="faq">
+        <h3>Is there an NEC solar calculator app for iPhone?</h3>
+        <p>Yes. FieldWatt for iPhone and iPad calculates string size with temperature correction (NEC 690.7), DC conductor sizing with the 156 percent rule (690.8), fuse and OCPD checks (690.9), and voltage drop, showing the worked steps and the code citation. It works offline.</p>
+        <h3>How do you calculate the maximum number of solar modules in a string?</h3>
+        <p>Correct the module Voc to the lowest expected ambient temperature using its temperature coefficient, then divide the inverter or system voltage rating by the corrected Voc and round down.</p>
+        <h3>What is the 156 percent rule in NEC 690.8?</h3>
+        <p>PV source circuit current is taken as 125 percent of Isc, and conductors must carry 125 percent of that for continuous duty. 1.25 times 1.25 is 1.5625, so conductors are sized for about 156 percent of Isc before derates.</p>
+        <h3>Which NEC editions does FieldWatt support?</h3>
+        <p>2017, 2020, 2023, and 2026. You pick the edition and every result cites it.</p>
+      </div>
+      <p class="mt-3" style="font-size:.85em;color:#475569">FieldWatt is a field aid, not a substitute for the NEC, NFPA 70E, the PE stamped drawings, the authority having jurisdiction, or manufacturer manuals. Calculations are estimates to be verified by a qualified person.</p>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="container">
+      <div>© 2026 ThrasherApps.com</div>
+      <div class="mt-2">
+        <a href="/fieldwatt/">FieldWatt</a> ·
+        <a href="/fieldwatt/privacy.html">Privacy</a> ·
+        <a href="/fieldwatt/terms.html">Terms</a> ·
+        <a href="/fieldwatt/support.html">Support</a>
+      </div>
+    </div>
+  </footer>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b89f3a0b9dd94ecb991c6e31aae799f8"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

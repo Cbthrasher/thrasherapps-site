@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-itunes-app" content="app-id=6790129179" />
+  <title>Fire Alarm Battery Calculation App and Worked Example | LoopWatt</title>
+  <meta name="description" content="How to size a fire alarm panel battery under NFPA 72: 24 hours of standby plus the alarm period, a safety factor, and the next standard battery. Worked example and an offline iPhone calculator." />
+  <link rel="canonical" href="https://thrasherapps.com/loopwatt/fire-alarm-battery-calculation.html" />
+  <meta property="og:title" content="Fire Alarm Battery Calculation App and Worked Example | LoopWatt" />
+  <meta property="og:description" content="How to size a fire alarm panel battery under NFPA 72: 24 hours of standby plus the alarm period, a safety factor, and the next standard battery. Worked example and an offline iPhone calculator." />
+  <meta property="og:url" content="https://thrasherapps.com/loopwatt/fire-alarm-battery-calculation.html" />
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    .ans{max-width:760px}
+    .ansLead{font-size:1.08em;background:#EFF6FF;border:1px solid #BFDBFE;border-radius:12px;padding:16px 18px;margin:14px 0;color:#1E3A5F}
+    .ans h2{margin-top:28px}
+    .ans table{border-collapse:collapse;width:100%;margin:10px 0;font-variant-numeric:tabular-nums}
+    .ans td,.ans th{border:1px solid #E5E7EB;padding:8px 10px;text-align:left;vertical-align:top}
+    .ans th{background:#F8FAFC}
+    .tblWrap{overflow-x:auto}
+    .work{background:#F8FAFC;border:1px solid #E5E7EB;border-radius:12px;padding:14px 18px;font-variant-numeric:tabular-nums}
+    .work p{margin:4px 0}
+    .refCta{background:#0F172A;color:#fff;border-radius:12px;padding:18px;margin:24px 0}
+    .refCta a.btn{background:#007AFF;color:#fff;border:0}
+    .refCta p{color:#CBD5E1;margin:6px 0 12px}
+    .faq h3{font-size:1.02em;margin:18px 0 4px}
+    .crumb{font-size:.9em;color:#475569;margin-bottom:6px}
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you calculate fire alarm battery size?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Multiply total standby current by 24 hours, add total alarm current multiplied by the alarm period (5 minutes for a typical fire alarm system, 15 minutes for emergency voice alarm communication), multiply by a safety factor, commonly 1.2, and round up to the next standard battery size."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there an app for fire alarm battery calculations?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. LoopWatt for iPhone and iPad has a battery and secondary power calculator that applies the 24 hour standby and alarm period, the aging factor, and suggests the next standard battery, citing NFPA 72 for the selected edition. It works offline."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What safety factor is used for fire alarm batteries?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A 20 percent margin (a factor of 1.2) is the common practice and what many panel manufacturers build into their battery worksheets. Follow the panel manufacturer's sheet where it differs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long must a fire alarm battery last?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Under NFPA 72, 24 hours of standby followed by the required alarm period, 5 minutes for most fire alarm systems and 15 minutes for emergency voice alarm communication systems. Check the edition adopted by your authority having jurisdiction."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "LoopWatt: Fire Alarm NFPA 72",
+  "operatingSystem": "iOS",
+  "applicationCategory": "BusinessApplication",
+  "description": "LoopWatt is an offline iPhone and iPad app for fire alarm technicians. Its battery and secondary power calculator sizes the panel battery from standby and alarm current, shows the formula and worked steps, cites NFPA 72 for your edition, and suggests the next standard battery size.",
+  "url": "https://thrasherapps.com/loopwatt/",
+  "downloadUrl": "https://apps.apple.com/us/app/id6790129179",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ThrasherApps",
+    "url": "https://thrasherapps.com/"
+  }
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/">ThrasherApps</a>
+      <nav class="nav-links">
+        <a href="/">Home</a>
+        <a href="/apps.html">Apps</a>
+        <a href="/loopwatt/">LoopWatt</a>
+        <a href="/loopwatt/support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container ans">
+      <div class="crumb"><a href="/loopwatt/">LoopWatt</a></div>
+      <h1 class="h2">Fire alarm battery calculation: the method, a worked example, and an app that does it</h1>
+      <div class="ansLead"><strong>Short answer:</strong> LoopWatt is an offline iPhone and iPad app for fire alarm technicians. Its battery and secondary power calculator takes your standby and alarm current, applies 24 hours of standby plus the alarm period and the aging factor, and returns the required amp hours and the next standard battery, with the formula, the worked steps, and the NFPA 72 citation for the 2016, 2019, 2022, or 2025 edition.</div>
+      <h2>The calculation</h2>
+      <p>NFPA 72 requires secondary power to run the system for 24 hours in standby and then operate the alarm load for the required alarm period: 5 minutes for a typical fire alarm system, 15 minutes for an emergency voice alarm communication system. The battery is then sized up with a safety factor for aging, commonly 20 percent, and rounded up to the next standard size.</p>
+      <div class="work">
+        <p>Standby Ah = total standby current (A) × 24 h</p>
+        <p>Alarm Ah = total alarm current (A) × alarm period (h)</p>
+        <p>Required Ah = (Standby Ah + Alarm Ah) × safety factor</p>
+      </div>
+      <h2>Worked example</h2>
+      <p>A panel with a standby draw of 0.45 A and an alarm draw of 2.10 A, 5 minute alarm period, 20 percent safety factor:</p>
+      <div class="work">
+        <p>Standby: 0.45 A × 24 h = 10.80 Ah</p>
+        <p>Alarm: 2.10 A × (5 ÷ 60) h = 0.175 Ah</p>
+        <p>Subtotal: 10.975 Ah</p>
+        <p>With safety factor: 10.975 × 1.20 = 13.17 Ah</p>
+        <p>Next standard battery: 18 Ah (a pair of 12 V 18 Ah batteries on a 24 V panel)</p>
+      </div>
+      <p>Most of the requirement is standby. Supervisory current from every module, detector, and annunciator adds up over 24 hours, which is why a missing device in the current draw list is the usual cause of an undersized battery.</p>
+      <h2>Where the numbers come from</h2>
+      <ul>
+        <li>Standby and alarm current for the panel and every device, from the manufacturer data sheets. LoopWatt carries a device current draw library to start from.</li>
+        <li>The alarm period your system type requires under the edition your authority having jurisdiction adopted.</li>
+        <li>The panel manufacturer's battery calculation sheet, which governs where it differs.</li>
+      </ul>
+      <h2>Free and Pro</h2>
+      <p>LoopWatt is free to download. The reference library search, unit conversions, and end of line resistor reference are free forever. The battery calculator is part of LoopWatt Pro, along with notification circuit voltage drop, candela, audibility and detector spacing, the inspection flow with the Record of Inspection and Testing PDF, every form, and the troubleshooting trees. Monthly and annual plans start with a 7 day free trial, so you can size a real battery before paying.</p>
+
+      <div class="refCta">
+        <strong>Size the battery on site, with no signal</strong>
+        <p>LoopWatt works in basements and mechanical rooms with zero coverage. No account, no ads, no tracking.</p>
+        <a class="btn" href="https://apps.apple.com/us/app/id6790129179">Get LoopWatt on the App Store</a>
+      </div>
+      <h2>Questions people ask</h2>
+      <div class="faq">
+        <h3>How do you calculate fire alarm battery size?</h3>
+        <p>Multiply total standby current by 24 hours, add total alarm current multiplied by the alarm period (5 minutes for a typical fire alarm system, 15 minutes for emergency voice alarm communication), multiply by a safety factor, commonly 1.2, and round up to the next standard battery size.</p>
+        <h3>Is there an app for fire alarm battery calculations?</h3>
+        <p>Yes. LoopWatt for iPhone and iPad has a battery and secondary power calculator that applies the 24 hour standby and alarm period, the aging factor, and suggests the next standard battery, citing NFPA 72 for the selected edition. It works offline.</p>
+        <h3>What safety factor is used for fire alarm batteries?</h3>
+        <p>A 20 percent margin (a factor of 1.2) is the common practice and what many panel manufacturers build into their battery worksheets. Follow the panel manufacturer&#x27;s sheet where it differs.</p>
+        <h3>How long must a fire alarm battery last?</h3>
+        <p>Under NFPA 72, 24 hours of standby followed by the required alarm period, 5 minutes for most fire alarm systems and 15 minutes for emergency voice alarm communication systems. Check the edition adopted by your authority having jurisdiction.</p>
+      </div>
+      <p class="mt-3" style="font-size:.85em;color:#475569">LoopWatt is a field aid, not a substitute for NFPA 72, NEC Article 760, the engineered drawings, or the manufacturer manuals. Work must be performed and verified by a qualified, certified person. Calculations are estimates to be verified by a qualified person.</p>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="container">
+      <div>© 2026 ThrasherApps.com</div>
+      <div class="mt-2">
+        <a href="/loopwatt/">LoopWatt</a> ·
+        <a href="/loopwatt/privacy.html">Privacy</a> ·
+        <a href="/loopwatt/terms.html">Terms</a> ·
+        <a href="/loopwatt/support.html">Support</a>
+      </div>
+    </div>
+  </footer>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b89f3a0b9dd94ecb991c6e31aae799f8"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
