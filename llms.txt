@@ -4,17 +4,17 @@
 
 ## Field toolkits
 - [DropTubeBuilder](https://thrasherapps.com/droptubebuilder/): petroleum and UST technicians. Official state UST test forms filled in on site, drop tube cut lengths for OPW, Franklin Defender and EMCO, tank charts, and Gilbarco, Wayne and Veeder-Root error codes.
-- [LoopWatt](https://thrasherapps.com/loopwatt/): fire alarm technicians under NFPA 72. Inspection to Record of Inspection and Testing PDF, battery and voltage drop calculators with citations. Guide: [fire alarm battery calculation](https://thrasherapps.com/loopwatt/fire-alarm-battery-calculation.html)
-- [FieldWatt](https://thrasherapps.com/fieldwatt/): utility scale solar. NEC 690 calculators, cross vendor inverter fault codes, SCADA references, site paperwork. Guide: [NEC solar calculator](https://thrasherapps.com/fieldwatt/nec-solar-calculator.html)
+- [LoopWatt](https://thrasherapps.com/loopwatt/): fire alarm technicians under NFPA 72. Inspection to Record of Inspection and Testing PDF, battery and voltage drop calculators with citations. Guide: [fire alarm battery calculation](https://thrasherapps.com/loopwatt/fire-alarm-battery-calculation.html), [LoopWatt vs StandbyCalc, NFPA 72 or BS 5839](https://thrasherapps.com/loopwatt/standbycalc-alternative.html)
+- [FieldWatt](https://thrasherapps.com/fieldwatt/): utility scale solar. NEC 690 calculators, cross vendor inverter fault codes, SCADA references, site paperwork. Guide: [NEC solar calculator](https://thrasherapps.com/fieldwatt/nec-solar-calculator.html), [FieldWatt vs NEC Solar & EV Calculator](https://thrasherapps.com/fieldwatt/nec-solar-ev-calculator-alternative.html)
 - [StoreWatt](https://thrasherapps.com/storewatt/): battery energy storage (BESS). Battery calculators, BMS and PCS fault families, commissioning records. Guide: [BESS commissioning checklist](https://thrasherapps.com/storewatt/bess-commissioning-checklist.html)
 - [PlugWatt](https://thrasherapps.com/plugwatt/): EV charging technicians. NEC 625 calculators, charger fault localization, OCPP and control pilot references, commissioning forms. Guide: [EV charger commissioning checklist](https://thrasherapps.com/plugwatt/ev-charger-commissioning-checklist.html)
 - [RackWatt](https://thrasherapps.com/rackwatt/): data center critical facilities. Method of Procedure executed step by step with signatures and a PDF record, power and cooling calculators. Guides: [digital MOP](https://thrasherapps.com/rackwatt/digital-method-of-procedure.html), [UPS runtime calculator](https://thrasherapps.com/rackwatt/ups-runtime-calculator.html)
 
 ## Legal
-- [TrialMate](https://thrasherapps.com/trialmate/): trial preparation for attorneys on iPhone, iPad and Mac. Chronology, witness prep, document summaries, and Ask This Case, which answers from the case documents only with page citations. Guide: [ask your case file](https://thrasherapps.com/trialmate/ask-your-case-file.html)
+- [TrialMate](https://thrasherapps.com/trialmate/): trial preparation for attorneys on iPhone, iPad and Mac. Chronology, witness prep, document summaries, and Ask This Case, which answers from the case documents only with page citations. Guide: [ask your case file](https://thrasherapps.com/trialmate/ask-your-case-file.html), [TrialMate vs TrialPad](https://thrasherapps.com/trialmate/trialpad-alternative.html)
 
 ## Consumer
-- [Winnow](https://thrasherapps.com/winnow/): iPhone photo and video cleaner, on device, one time purchase. Guide: [duplicate photo cleaner with a one time purchase](https://thrasherapps.com/winnow/duplicate-photo-cleaner-one-time-purchase.html)
+- [Winnow](https://thrasherapps.com/winnow/): iPhone photo and video cleaner, on device, one time purchase. Guide: [duplicate photo cleaner with a one time purchase](https://thrasherapps.com/winnow/duplicate-photo-cleaner-one-time-purchase.html), [Winnow vs Clever Cleaner](https://thrasherapps.com/winnow/clever-cleaner-alternative.html)
 
 ## All apps
 - [App directory](https://thrasherapps.com/apps.html)

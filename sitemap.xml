@@ -107,11 +107,15 @@
   </url>
   <url>
     <loc>https://thrasherapps.com/fieldwatt/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://thrasherapps.com/fieldwatt/nec-solar-calculator.html</loc>
     <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://thrasherapps.com/fieldwatt/nec-solar-ev-calculator-alternative.html</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://thrasherapps.com/fieldwatt/privacy.html</loc>
@@ -211,7 +215,7 @@
   </url>
   <url>
     <loc>https://thrasherapps.com/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -240,7 +244,7 @@
   </url>
   <url>
     <loc>https://thrasherapps.com/loopwatt/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://thrasherapps.com/loopwatt/privacy.html</loc>
@@ -261,6 +265,10 @@
   <url>
     <loc>https://thrasherapps.com/loopwatt/reference/troubleFamilies.html</loc>
     <lastmod>2026-11-22</lastmod>
+  </url>
+  <url>
+    <loc>https://thrasherapps.com/loopwatt/standbycalc-alternative.html</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://thrasherapps.com/loopwatt/support.html</loc>
@@ -372,7 +380,7 @@
   </url>
   <url>
     <loc>https://thrasherapps.com/plugwatt/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://thrasherapps.com/plugwatt/privacy.html</loc>
@@ -424,7 +432,7 @@
   </url>
   <url>
     <loc>https://thrasherapps.com/rackwatt/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://thrasherapps.com/rackwatt/privacy.html</loc>
@@ -488,7 +496,7 @@
   </url>
   <url>
     <loc>https://thrasherapps.com/storewatt/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://thrasherapps.com/storewatt/privacy.html</loc>
@@ -576,7 +584,7 @@
   </url>
   <url>
     <loc>https://thrasherapps.com/trialmate/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://thrasherapps.com/trialmate/privacy.html</loc>
@@ -871,6 +879,10 @@
     <lastmod>2026-11-22</lastmod>
   </url>
   <url>
+    <loc>https://thrasherapps.com/trialmate/trialpad-alternative.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
     <loc>https://thrasherapps.com/usttester/</loc>
     <lastmod>2026-11-21</lastmod>
   </url>
@@ -887,12 +899,16 @@
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
+    <loc>https://thrasherapps.com/winnow/clever-cleaner-alternative.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
     <loc>https://thrasherapps.com/winnow/duplicate-photo-cleaner-one-time-purchase.html</loc>
     <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://thrasherapps.com/winnow/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://thrasherapps.com/winnow/privacy.html</loc>
