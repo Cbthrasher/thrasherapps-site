@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-itunes-app" content="app-id=6788584092" />
+  <title>ABB Terra AC Wallbox Error Codes 0x0102, 0x0108, 0x0112 Explained | PlugWatt</title>
+  <meta name="description" content="ABB Terra AC wallbox error codes explained: 0x0102 DC residual current, 0x0104 AC residual current, 0x0108 relay stuck, 0x0112 missing earth, 0x0114 L and N reversed, overcurrent, overheat, over and undervoltage." />
+  <link rel="canonical" href="https://thrasherapps.com/plugwatt/abb-terra-error-codes.html" />
+  <meta property="og:title" content="ABB Terra AC Wallbox Error Codes 0x0102, 0x0108, 0x0112 Explained | PlugWatt" />
+  <meta property="og:description" content="ABB Terra AC wallbox error codes explained: 0x0102 DC residual current, 0x0104 AC residual current, 0x0108 relay stuck, 0x0112 missing earth, 0x0114 L and N reversed, overcurrent, overheat, over and undervoltage." />
+  <meta property="og:url" content="https://thrasherapps.com/plugwatt/abb-terra-error-codes.html" />
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    .ans{max-width:760px}
+    .ansLead{font-size:1.08em;background:#EFF6FF;border:1px solid #BFDBFE;border-radius:12px;padding:16px 18px;margin:14px 0;color:#1E3A5F}
+    .ans h2{margin-top:28px}
+    .ans table{border-collapse:collapse;width:100%;margin:10px 0;font-variant-numeric:tabular-nums}
+    .ans td,.ans th{border:1px solid #E5E7EB;padding:8px 10px;text-align:left;vertical-align:top}
+    .ans th{background:#F8FAFC}
+    .tblWrap{overflow-x:auto}
+    .work{background:#F8FAFC;border:1px solid #E5E7EB;border-radius:12px;padding:14px 18px;font-variant-numeric:tabular-nums}
+    .work p{margin:4px 0}
+    .refCta{background:#0F172A;color:#fff;border-radius:12px;padding:18px;margin:24px 0}
+    .refCta a.btn{background:#007AFF;color:#fff;border:0}
+    .refCta p{color:#CBD5E1;margin:6px 0 12px}
+    .faq h3{font-size:1.02em;margin:18px 0 4px}
+    .crumb{font-size:.9em;color:#475569;margin-bottom:6px}
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does ABB Terra error 0x0102 mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The charger detected DC residual current leaking to ground above 6 mA. On a Level 2 unit this is the DC leakage detection required so that an upstream AC residual current device is not blinded by DC. First check: Treat it as a real leakage path until proven otherwise rather than resetting to see whether it clears."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does ABB Terra error 0x0104 mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AC residual current above 30 mA leaking to ground. Same family as the DC detection but on the AC side, and the threshold where personnel protection acts. First check: Treat as a live earth fault and do not reset repeatedly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does ABB Terra error 0x0106 mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The residual current monitor failed its own self test, so the protection cannot be relied on. The unit is reporting that its safety device is not trustworthy. First check: Take the unit out of service, because personnel protection is what is reporting faulty."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there an app with ABB Terra error codes that works offline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. PlugWatt for iPhone and iPad carries the ABB Terra codes with the checks in order in its free reference library, along with fault families for other charger brands, and it works with no signal."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "PlugWatt: EV Charging Toolkit",
+  "operatingSystem": "iOS",
+  "applicationCategory": "BusinessApplication",
+  "description": "This page lists 13 ABB Terra AC wallbox error codes (0x0102, 0x0104, 0x0106, 0x0108, 0x0112, 0x0114, 0x0118 and more), what each one means, and what to check, in order. The same notes, plus service notes for the Terra DC fast chargers, are free and offline in PlugWatt for iPhone and iPad.",
+  "url": "https://thrasherapps.com/plugwatt/",
+  "downloadUrl": "https://apps.apple.com/us/app/id6788584092",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ThrasherApps",
+    "url": "https://thrasherapps.com/"
+  }
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/">ThrasherApps</a>
+      <nav class="nav-links">
+        <a href="/">Home</a>
+        <a href="/apps.html">Apps</a>
+        <a href="/plugwatt/">PlugWatt</a>
+        <a href="/plugwatt/support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container ans">
+      <div class="crumb"><a href="/plugwatt/">PlugWatt</a></div>
+      <h1 class="h2">ABB Terra error codes and what to check</h1>
+      <div class="ansLead"><strong>Short answer:</strong> This page lists 13 ABB Terra AC wallbox error codes (0x0102, 0x0104, 0x0106, 0x0108, 0x0112, 0x0114, 0x0118 and more), what each one means, and what to check, in order. The same notes, plus service notes for the Terra DC fast chargers, are free and offline in PlugWatt for iPhone and iPad.</div>
+      <h2>All ABB codes on this page</h2>
+      <div class="tblWrap"><table><tr><th>Code</th><th>What it means</th><th>Severity</th></tr><tr><td><a href="#c0"><strong>0x0102</strong></a></td><td>Residual current error, DC 6 mA</td><td>Safety critical</td></tr><tr><td><a href="#c1"><strong>0x0104</strong></a></td><td>Residual current error, AC 30 mA</td><td>Safety critical</td></tr><tr><td><a href="#c2"><strong>0x0106</strong></a></td><td>Residual current monitor self test error</td><td>Safety critical</td></tr><tr><td><a href="#c3"><strong>0x0108</strong></a></td><td>Relay stuck error</td><td>Safety critical</td></tr><tr><td><a href="#c4"><strong>0x0112</strong></a></td><td>Missing earth error</td><td>Safety critical</td></tr><tr><td><a href="#c5"><strong>0x0114</strong></a></td><td>L and N reverse error</td><td>Safety critical</td></tr><tr><td><a href="#c6"><strong>0x0118</strong></a></td><td>Missing phase</td><td></td></tr><tr><td><a href="#c7"><strong>0x0004</strong></a></td><td>Overcurrent</td><td></td></tr><tr><td><a href="#c8"><strong>0x0116</strong></a></td><td>Overheat</td><td></td></tr><tr><td><a href="#c9"><strong>0x0110</strong></a></td><td>Cable undercapacity</td><td></td></tr><tr><td><a href="#c10"><strong>0x0100</strong></a></td><td>Internal board to board communication error</td><td></td></tr><tr><td><a href="#c11"><strong>0x0008</strong></a></td><td>Overvoltage</td><td></td></tr><tr><td><a href="#c12"><strong>0x0010</strong></a></td><td>Undervoltage</td><td></td></tr></table></div>
+      <h2>ABB Terra service notes</h2>
+      <p>Terra units report detailed module and isolation diagnostics; pull the service log before opening the cabinet, and treat isolation trips as live ground faults.</p>
+      <ul><li>Isolation monitoring trips are a common Terra service call; moisture in glands and conduit is the usual find</li><li>Power modules are hot swap by procedure on larger Terra models</li><li>Terra HP liquid cooled cable loops need coolant checks on PM visits</li></ul>
+      <h2>Terra DC fast charger models</h2>
+      <div class="tblWrap"><table><tr><th>Model</th><th>Power</th><th>Notes</th></tr><tr><td>Terra 54</td><td>50 kW</td><td>Workhorse corridor unit; CCS plus CHAdeMO variants common.</td></tr><tr><td>Terra 124 and 184</td><td>120 to 180 kW</td><td>Modular power stacks; dual simultaneous outputs on many builds.</td></tr><tr><td>Terra HP</td><td>175 to 350 kW</td><td>Liquid cooled cables; separate power cabinet and dispenser.</td></tr></table></div>
+      <h2>What each code means and what to check</h2>
+      <h3 id="c0">0x0102: Residual current error, DC 6 mA</h3>
+      <p>The charger detected DC residual current leaking to ground above 6 mA. On a Level 2 unit this is the DC leakage detection required so that an upstream AC residual current device is not blinded by DC.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Treat it as a real leakage path until proven otherwise rather than resetting to see whether it clears</li><li>Check the vehicle first by trying a different EV, since a failing on board charger is a common source of DC leakage and the charger is reporting correctly</li><li>Check for moisture in the enclosure, the cable gland and the connector, which is the usual cause after weather</li><li>Inspect the output cable for damage where it is driven over or pulled</li><li>Check the connector pins for corrosion or debris bridging to earth</li><li>If it repeats on multiple vehicles the fault is the charger side; escalate rather than resetting repeatedly</li></ol>
+      <h3 id="c1">0x0104: Residual current error, AC 30 mA</h3>
+      <p>AC residual current above 30 mA leaking to ground. Same family as the DC detection but on the AC side, and the threshold where personnel protection acts.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Treat as a live earth fault and do not reset repeatedly</li><li>Try a different vehicle to separate the EV from the charger</li><li>Check for water ingress at the enclosure, gland and connector</li><li>Inspect the output cable along its full length for damage</li><li>Check the AC supply wiring and terminations inside the unit for a conductor touching earth</li><li>Check whether it correlates with rain or wash down, which points at ingress rather than electronics</li></ol>
+      <h3 id="c2">0x0106: Residual current monitor self test error</h3>
+      <p>The residual current monitor failed its own self test, so the protection cannot be relied on. The unit is reporting that its safety device is not trustworthy.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Take the unit out of service, because personnel protection is what is reporting faulty</li><li>Power cycle once to rule out a transient self test failure</li><li>Check the monitor module connections and its wiring</li><li>Do not disable or bypass the monitor to keep the charger earning</li><li>Replace the monitor if the self test keeps failing, and retest before returning to service</li></ol>
+      <h3 id="c3">0x0108: Relay stuck error</h3>
+      <p>A relay contact is overheated or damaged and is not behaving as commanded. A welded relay means the output may stay energised when the charger believes it is off.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Treat the output as potentially live regardless of what the unit indicates</li><li>Isolate and verify absence of voltage before touching the output</li><li>Inspect the relay for heat damage, discoloration and pitting</li><li>Establish what damaged it, because closing into a fault or a high resistance connection will destroy the replacement the same way</li><li>Check the output cable and connector for a fault that caused the overload</li><li>Replace the relay rather than attempting to clean or reuse it</li></ol>
+      <h3 id="c4">0x0112: Missing earth error</h3>
+      <p>The unit is not earthed correctly. Everything protective on a charger depends on a solid earth reference, so nothing else can be trusted while this is present.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Take the unit out of service; without earth the protection functions cannot work</li><li>Check the earth conductor termination at the charger</li><li>Check earth continuity back to the panel, measuring rather than looking</li><li>Check the earth connection at the supply end and at any junction in between</li><li>Check for a corroded or loose earth lug, which is the common failure outdoors</li><li>Do not return the unit to service until earth continuity is proven</li></ol>
+      <h3 id="c5">0x0114: L and N reverse error</h3>
+      <p>Line and neutral are reversed on the AC input. The unit works out that the supply is wired the wrong way round.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Isolate before touching anything, since the wiring is by definition not what the labels say</li><li>Confirm the reversal at the charger terminals with a meter rather than trusting colours</li><li>Trace back to the supplying breaker, because the error is usually made at the panel or a junction</li><li>Correct the wiring and verify polarity at the charger before re energising</li><li>Check any other outlets or equipment on the same circuit, since a reversal usually affects more than one thing</li></ol>
+      <h3 id="c6">0x0118: Missing phase</h3>
+      <p>A phase is missing or reversed on the supply. On a three phase unit that means it cannot deliver rated output and may not start at all.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Check the supply breaker, since a single pole tripped on a three phase breaker is the usual cause</li><li>Measure all three phases at the charger input rather than at the panel</li><li>Check for a blown fuse on one phase</li><li>Check phase rotation if the unit reports reversal rather than absence</li><li>Check terminations at the charger and at the panel for a loose or burnt conductor</li><li>Look for a utility side issue if all three are low or one is absent at the service</li></ol>
+      <h3 id="c7">0x0004: Overcurrent</h3>
+      <p>There is an overload on the vehicle side. The charger is limiting because the EV is drawing more than the session allows.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Check whether it happens with one vehicle or several, because one vehicle points at that EV&#x27;s on board charger</li><li>Check the configured maximum current against the cable rating and the circuit</li><li>Check the vehicle&#x27;s own charge settings, since some EVs allow a current limit to be set on board</li><li>Check the connector and cable for heat damage, which both causes and results from overcurrent</li><li>Do not raise the current limit to stop the alarm</li></ol>
+      <h3 id="c8">0x0116: Overheat</h3>
+      <p>Charging current is too high for the conditions and the unit is protecting itself. Thermal management on a charger is mostly airflow and connection quality.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Check the connector and cable for heat damage first, because a high resistance connection generates heat exactly where this trips</li><li>Check the ambient temperature and whether the unit is in direct sun</li><li>Check ventilation openings and any filter for blockage</li><li>Check the terminations inside the unit for a loose connection, which heats under load</li><li>Check whether it derates at the same time each day, which points at ambient rather than a fault</li><li>Let it cool and retest under load rather than assuming the reset fixed it</li></ol>
+      <h3 id="c9">0x0110: Cable undercapacity</h3>
+      <p>The attached cable is rated below the device&#x27;s rated current. The charger is refusing to deliver more than the cable can carry, which is correct behaviour.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Check the cable rating against the unit&#x27;s configured output</li><li>Check whether the cable was replaced with a lower rated assembly</li><li>Check the proximity pilot resistor, since that is how the cable declares its rating and a wrong or damaged resistor misreports it</li><li>Fit the correct cable rather than raising the configured current</li><li>Inspect the connector for damage that may have altered the proximity circuit</li></ol>
+      <h3 id="c10">0x0100: Internal board to board communication error</h3>
+      <p>Internal boards are not communicating with each other. This is inside the unit rather than out on the installation.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Power cycle once, since a single internal comm fault is often transient</li><li>Check internal ribbon and harness connections are seated, especially after any service work</li><li>Check for moisture or corrosion inside the enclosure</li><li>Check firmware versions across the boards if any were replaced</li><li>Escalate to ABB rather than swapping boards speculatively</li></ol>
+      <h3 id="c11">0x0008: Overvoltage</h3>
+      <p>Supply voltage above the permitted window. The charger stops rather than passing it to the vehicle.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Measure the supply voltage at the charger input under load, not at rest</li><li>Check whether other equipment on the same supply is also seeing high voltage, which points upstream</li><li>Check the neutral connection, since a poor neutral produces high voltage on one leg and low on another</li><li>Check transformer tap settings if the site is consistently high</li><li>Contact the utility if the supply itself is out of range</li></ol>
+      <h3 id="c12">0x0010: Undervoltage</h3>
+      <p>Supply voltage below the permitted window, which the charger will not work through.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Measure at the charger input under load, since voltage drop only shows when current flows</li><li>Check the conductor size against the run length, because a long undersized run is the classic cause</li><li>Check terminations at both ends for a high resistance joint</li><li>Check whether other loads on the circuit pull it down when they start</li><li>Check the supply at the panel to separate the branch circuit from the service</li></ol>
+      <h2>Free in PlugWatt, offline</h2>
+      <p>These notes come from the reference library inside PlugWatt, the offline iPhone and iPad toolkit for EV charger technicians. The library is free in the app, with no account, and it works with no signal, which is where most of these codes show up.</p>
+
+      <div class="refCta">
+        <strong>Carry the ABB codes on site, with no signal</strong>
+        <p>PlugWatt keeps the codes, the checks in order, and the safety notes on your phone. No account, no ads, no tracking.</p>
+        <a class="btn" href="https://apps.apple.com/us/app/id6788584092">Get PlugWatt on the App Store</a>
+      </div>
+      <h2>Questions people ask</h2>
+      <div class="faq">
+        <h3>What does ABB Terra error 0x0102 mean?</h3>
+        <p>The charger detected DC residual current leaking to ground above 6 mA. On a Level 2 unit this is the DC leakage detection required so that an upstream AC residual current device is not blinded by DC. First check: Treat it as a real leakage path until proven otherwise rather than resetting to see whether it clears.</p>
+        <h3>What does ABB Terra error 0x0104 mean?</h3>
+        <p>AC residual current above 30 mA leaking to ground. Same family as the DC detection but on the AC side, and the threshold where personnel protection acts. First check: Treat as a live earth fault and do not reset repeatedly.</p>
+        <h3>What does ABB Terra error 0x0106 mean?</h3>
+        <p>The residual current monitor failed its own self test, so the protection cannot be relied on. The unit is reporting that its safety device is not trustworthy. First check: Take the unit out of service, because personnel protection is what is reporting faulty.</p>
+        <h3>Is there an app with ABB Terra error codes that works offline?</h3>
+        <p>Yes. PlugWatt for iPhone and iPad carries the ABB Terra codes with the checks in order in its free reference library, along with fault families for other charger brands, and it works with no signal.</p>
+      </div>
+      <p class="mt-3" style="font-size:.85em;color:#475569">PlugWatt is a field aid, not a substitute for the manufacturer&#x27;s manual, the governing codes, or the authority having jurisdiction. Codes, wording and menus change by model and firmware; the manual for the installed equipment governs. ABB is a trademark of its owner. ThrasherApps is not affiliated with, endorsed by, or sponsored by ABB.</p>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="container">
+      <div>© 2026 ThrasherApps.com</div>
+      <div class="mt-2">
+        <a href="/plugwatt/">PlugWatt</a> ·
+        <a href="/plugwatt/privacy.html">Privacy</a> ·
+        <a href="/plugwatt/terms.html">Terms</a> ·
+        <a href="/plugwatt/support.html">Support</a>
+      </div>
+    </div>
+  </footer>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b89f3a0b9dd94ecb991c6e31aae799f8"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

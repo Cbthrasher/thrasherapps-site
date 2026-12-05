@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-itunes-app" content="app-id=6790129179" />
+  <title>Simplex Trouble Messages: No Answer, Earth Fault, Dirty, IDNAC and What to Check | LoopWatt</title>
+  <meta name="description" content="Simplex 4007ES, 4010ES and 4100ES trouble messages explained: No answer, Duplicate device, Wrong device, Earth fault, Channel Overcurrent, IDNAC, Smoke Detector Dirty and more, with checks in order." />
+  <link rel="canonical" href="https://thrasherapps.com/loopwatt/simplex-trouble-messages.html" />
+  <meta property="og:title" content="Simplex Trouble Messages: No Answer, Earth Fault, Dirty, IDNAC and What to Check | LoopWatt" />
+  <meta property="og:description" content="Simplex 4007ES, 4010ES and 4100ES trouble messages explained: No answer, Duplicate device, Wrong device, Earth fault, Channel Overcurrent, IDNAC, Smoke Detector Dirty and more, with checks in order." />
+  <meta property="og:url" content="https://thrasherapps.com/loopwatt/simplex-trouble-messages.html" />
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    .ans{max-width:760px}
+    .ansLead{font-size:1.08em;background:#EFF6FF;border:1px solid #BFDBFE;border-radius:12px;padding:16px 18px;margin:14px 0;color:#1E3A5F}
+    .ans h2{margin-top:28px}
+    .ans table{border-collapse:collapse;width:100%;margin:10px 0;font-variant-numeric:tabular-nums}
+    .ans td,.ans th{border:1px solid #E5E7EB;padding:8px 10px;text-align:left;vertical-align:top}
+    .ans th{background:#F8FAFC}
+    .tblWrap{overflow-x:auto}
+    .work{background:#F8FAFC;border:1px solid #E5E7EB;border-radius:12px;padding:14px 18px;font-variant-numeric:tabular-nums}
+    .work p{margin:4px 0}
+    .refCta{background:#0F172A;color:#fff;border-radius:12px;padding:18px;margin:24px 0}
+    .refCta a.btn{background:#007AFF;color:#fff;border:0}
+    .refCta p{color:#CBD5E1;margin:6px 0 12px}
+    .faq h3{font-size:1.02em;margin:18px 0 4px}
+    .crumb{font-size:.9em;color:#475569;margin-bottom:6px}
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does No answer mean on a Simplex panel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The device is not responding on its channel. The panel is polling that address and nothing comes back. First check: Note the channel and address from the point label before walking anywhere."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does Duplicate device mean on a Simplex panel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Two devices on the channel have the same address. Both answer the same poll and the panel cannot tell them apart. First check: Treat this as the cause of any intermittent or wandering faults on that channel, because duplicates present exactly that way."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does Wrong device mean on a Simplex panel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The channel detects a device programmed as the wrong device type. The panel expects one thing and something else answered. First check: Check the device physically installed against what the point is programmed as."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there an app with Simplex trouble codes that works offline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. LoopWatt for iPhone and iPad carries the Simplex trouble messages with the checks in order in its free reference library, and it works with no signal."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "LoopWatt: Fire Alarm NFPA 72",
+  "operatingSystem": "iOS",
+  "applicationCategory": "BusinessApplication",
+  "description": "This page lists 17 Simplex trouble messages (No answer, Duplicate device, Wrong device, Extra Device, Short Circuit, Earth fault, Earth Fault Search, Communications Failure and more), what each one means, and what to check, in the order a technician would check it. Simplex covers 4007ES, 4010ES, 4100ES addressable platforms; IDNet and MAPNET device protocols; TrueAlarm analog sensing. The same notes are free and offline in LoopWatt for iPhone and iPad.",
+  "url": "https://thrasherapps.com/loopwatt/",
+  "downloadUrl": "https://apps.apple.com/us/app/id6790129179",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ThrasherApps",
+    "url": "https://thrasherapps.com/"
+  }
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/">ThrasherApps</a>
+      <nav class="nav-links">
+        <a href="/">Home</a>
+        <a href="/apps.html">Apps</a>
+        <a href="/loopwatt/">LoopWatt</a>
+        <a href="/loopwatt/support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container ans">
+      <div class="crumb"><a href="/loopwatt/">LoopWatt</a></div>
+      <h1 class="h2">Simplex fire alarm trouble messages and what to check</h1>
+      <div class="ansLead"><strong>Short answer:</strong> This page lists 17 Simplex trouble messages (No answer, Duplicate device, Wrong device, Extra Device, Short Circuit, Earth fault, Earth Fault Search, Communications Failure and more), what each one means, and what to check, in the order a technician would check it. Simplex covers 4007ES, 4010ES, 4100ES addressable platforms; IDNet and MAPNET device protocols; TrueAlarm analog sensing. The same notes are free and offline in LoopWatt for iPhone and iPad.</div>
+      <h2>All Simplex codes on this page</h2>
+      <div class="tblWrap"><table><tr><th>Code</th><th>What it means</th><th></th></tr><tr><td><a href="#c0"><strong>No answer</strong></a></td><td>The device is not responding on its channel.</td><td></td></tr><tr><td><a href="#c1"><strong>Duplicate device</strong></a></td><td>Two devices on the channel have the same address.</td><td></td></tr><tr><td><a href="#c2"><strong>Wrong device</strong></a></td><td>The channel detects a device programmed as the wrong device type.</td><td></td></tr><tr><td><a href="#c3"><strong>Extra Device</strong></a></td><td>One or more devices are present on the channel that have not been configured for it.</td><td></td></tr><tr><td><a href="#c4"><strong>Short Circuit</strong></a></td><td>A short is detected on the channel.</td><td></td></tr><tr><td><a href="#c5"><strong>Earth fault</strong></a></td><td>A positive or negative earth fault on the channel.</td><td></td></tr><tr><td><a href="#c6"><strong>Earth Fault Search</strong></a></td><td>The earth fault search diagnostic is running.</td><td></td></tr><tr><td><a href="#c7"><strong>Communications Failure</strong></a></td><td>None of the devices configured on the channel are communicating.</td><td></td></tr><tr><td><a href="#c8"><strong>Controller failure</strong></a></td><td>The channel cannot detect its controller.</td><td></td></tr><tr><td><a href="#c9"><strong>Main Overcurrent</strong></a></td><td>The IDNAC card is drawing more current than it should.</td><td></td></tr><tr><td><a href="#c10"><strong>Channel Overcurrent</strong></a></td><td>A single signaling line circuit is drawing above its rating.</td><td></td></tr><tr><td><a href="#c11"><strong>IDNAC Sig Unpowered</strong></a></td><td>The IDNAC card is not receiving signal power.</td><td></td></tr><tr><td><a href="#c12"><strong>IDNAC Power Trouble</strong></a></td><td>The IDNAC card has been damaged, affecting its ability to communicate and power field appliances.</td><td></td></tr><tr><td><a href="#c13"><strong>Smoke Detector Dirty</strong></a></td><td>A TrueAlarm sensor&#x27;s average value has reached the dirty threshold.</td><td></td></tr><tr><td><a href="#c14"><strong>Smoke Detector Excessively Dirty</strong></a></td><td>The sensor&#x27;s average value has reached the higher threshold.</td><td></td></tr><tr><td><a href="#c15"><strong>Almost Dirty</strong></a></td><td>A TrueAlarm sensor close to the dirty threshold can be made to report as though it were already dirty.</td><td></td></tr><tr><td><a href="#c16"><strong>Expired Trouble</strong></a></td><td>A CO sensor has reached its expiration.</td><td></td></tr></table></div>
+      <h2>How Simplex panels report trouble</h2>
+      <ul><li>TrueAlarm sensors report almost dirty and dirty service conditions before nuisance level</li><li>Card level troubles (loop card, NAC card) list separately from point troubles</li><li>Ground faults isolate per power supply or loop card on larger systems, which helps localization</li></ul>
+      <h2>Panel menu basics</h2>
+      <ul><li>Front panel access levels gate functions; level 3 and up changes state</li><li>System reports menu prints sensitivity reports that satisfy the sensitivity test requirement</li><li>Walk test by group with or without notification</li></ul>
+      <h2>What each code means and what to check</h2>
+      <h3 id="c0">No answer: Device trouble</h3>
+      <p>The device is not responding on its channel. The panel is polling that address and nothing comes back.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Note the channel and address from the point label before walking anywhere</li><li>Check the device is present and fully seated in its base</li><li>Check the address matches what is programmed, especially after a replacement</li><li>Check whether consecutive addresses went quiet together, because that is a wiring break rather than several device failures</li><li>Check terminations at the device and at the previous device on the channel</li><li>Swap a known good device of the same type into the address to separate device from wiring</li></ol>
+      <h3 id="c1">Duplicate device: Device trouble</h3>
+      <p>Two devices on the channel have the same address. Both answer the same poll and the panel cannot tell them apart.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Treat this as the cause of any intermittent or wandering faults on that channel, because duplicates present exactly that way</li><li>Check any device installed or replaced recently, since a new device left at a default address is the usual source</li><li>Pull one suspect device and see whether the duplicate clears, which identifies the pair</li><li>Re address the incorrect device and confirm both points report independently</li><li>Walk the channel and verify the as built address list against what is actually installed</li></ol>
+      <h3 id="c2">Wrong device: Device trouble</h3>
+      <p>The channel detects a device programmed as the wrong device type. The panel expects one thing and something else answered.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Check the device physically installed against what the point is programmed as</li><li>Check whether a head was swapped for a different type, a photo for a heat or a standard for a TrueAlarm</li><li>Check the base type matches the head, since sounder and relay bases change what the panel sees</li><li>Either fit the correct device or reprogram the point, but do not leave them disagreeing</li><li>Test the point after correcting, since device type drives how it alarms</li></ol>
+      <h3 id="c3">Extra Device: Device trouble</h3>
+      <p>One or more devices are present on the channel that have not been configured for it. Something is answering that the programming does not know about.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Identify which address is answering unexpectedly</li><li>Check whether a device was added during other trade work and never programmed</li><li>Check whether a device was moved from another channel and kept its address</li><li>Either add it to the programming or remove it, since an unconfigured device is not supervised or annunciated</li><li>Update the as built documentation, because this usually means the record is wrong</li></ol>
+      <h3 id="c4">Short Circuit: Device trouble</h3>
+      <p>A short is detected on the channel. Simplex clears this automatically once the short is removed, which makes it useful for confirming a repair.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Lift the channel at the card and measure to confirm the short is in the field wiring rather than the card</li><li>Check for a pinched or skinned conductor at a back box, which is where most shorts live</li><li>Check for water in a box or device, particularly exterior and parking structure runs</li><li>Split the channel at a reachable midpoint and measure each half, and leave a disconnected half disconnected while you work</li><li>Check any device added or disturbed recently</li><li>The message clearing by itself confirms the repair, so use that rather than guessing</li></ol>
+      <h3 id="c5">Earth fault: Device trouble</h3>
+      <p>A positive or negative earth fault on the channel. Fire alarm wiring has no dedicated ground, so a conductor has found an unintended path to a grounded surface.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Do not leave the system impaired: notify the authority having jurisdiction and the monitoring company, place the system on test, and post a fire watch if required</li><li>Note whether it is the positive or negative side, since Simplex tells you and that halves the search</li><li>Check the panel history for when it started and what else happened at that time</li><li>Disconnect field channels one at a time to establish whether the fault is on a channel or in the panel</li><li>Walk the suspect channel against the usual causes: water at a ceiling device, a pinched conductor, a screw through cable, exterior devices after rain</li><li>Split the channel and leave each removed section removed, because faults can sit on more than one section at once</li><li>Measure conductor to ground with an ohmmeter before reaching for an insulation tester, and never megger with devices connected</li></ol>
+      <h3 id="c6">Earth Fault Search: System trouble</h3>
+      <p>The earth fault search diagnostic is running. This is the panel hunting the fault for you, and system processes are suspended while it does.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Let it finish and read the progress on the display, because interrupting it wastes the diagnostic</li><li>Understand that system processes are suspended during the search, so the system is impaired while it runs</li><li>Confirm the monitoring company knows if the search is being run deliberately</li><li>Use the result to target the walk rather than starting a manual hunt</li><li>Confirm the system returns to normal processing when the search completes</li></ol>
+      <h3 id="c7">Communications Failure: System trouble</h3>
+      <p>None of the devices configured on the channel are communicating. The whole channel is dark rather than one device.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Check the channel wiring at the card first, because losing every device at once points at the head end</li><li>Check the card is seated and powered</li><li>Check for a short or open right at the start of the run</li><li>Check whether recent work disturbed the channel wiring</li><li>Treat the entire channel as unprotected and notify accordingly while it is down</li><li>Swap the card only after the wiring is proven</li></ol>
+      <h3 id="c8">Controller failure: System trouble</h3>
+      <p>The channel cannot detect its controller. Everything on that channel is unavailable.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Check the controller card is seated and powered</li><li>Check the card indicators against the manual for the installed firmware</li><li>Check the panel history for when the controller dropped out</li><li>Power cycle per the manufacturer procedure rather than pulling cards live</li><li>Treat the channel as impaired and notify the authority having jurisdiction and the monitoring company</li><li>Escalate to Simplex support rather than swapping cards speculatively</li></ol>
+      <h3 id="c9">Main Overcurrent: System trouble</h3>
+      <p>The IDNAC card is drawing more current than it should. Simplex directs you to check for faults on the circuit.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Check for faults on the circuits fed by that card, which is the manufacturer&#x27;s own first instruction</li><li>Check for a short on any notification circuit, since appliances draw hard into a fault</li><li>Disconnect circuits one at a time to find which one is pulling the current</li><li>Check for water in an appliance back box on exterior or wet location circuits</li><li>Recalculate the load if appliances were added, because an overloaded circuit is a design problem rather than a fault</li><li>Correct the overcurrent before attempting to restore power</li></ol>
+      <h3 id="c10">Channel Overcurrent: System trouble</h3>
+      <p>A single signaling line circuit is drawing above its rating.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Identify the channel and what is on it</li><li>Check for a short or partial short on that channel</li><li>Check for water ingress at devices on the run</li><li>Check whether devices were added to the channel without recalculating the load</li><li>Disconnect sections progressively to find the section drawing the current</li><li>Correct the cause rather than resetting, because the card is protecting itself</li></ol>
+      <h3 id="c11">IDNAC Sig Unpowered: System trouble</h3>
+      <p>The IDNAC card is not receiving signal power. Simplex is explicit about the fix: correct the overcurrent, then perform a hardware reset to restore power.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Find and correct the overcurrent condition first, because the card will not restore while the fault is present</li><li>Check the circuits the card feeds for shorts</li><li>Perform a hardware reset once the fault is cleared, which is the manufacturer&#x27;s stated procedure</li><li>Confirm the card powers up and the circuits report normal</li><li>Test the notification appliances afterwards rather than assuming they came back</li></ol>
+      <h3 id="c12">IDNAC Power Trouble: System trouble</h3>
+      <p>The IDNAC card has been damaged, affecting its ability to communicate and power field appliances. Simplex states plainly that the card must be replaced.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Accept that this one is a replacement rather than a repair, because the manufacturer says so</li><li>Treat every notification circuit on that card as out of service and notify the authority having jurisdiction and the monitoring company</li><li>Establish whether a fault on the circuits damaged the card, so the replacement does not fail the same way</li><li>Check the circuits for shorts or water before fitting a new card</li><li>Fully test notification on that card after replacement</li></ol>
+      <h3 id="c13">Smoke Detector Dirty: Device trouble</h3>
+      <p>A TrueAlarm sensor&#x27;s average value has reached the dirty threshold. TrueAlarm compensates for gradual contamination and reports when the compensation runs low.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Note the address and schedule the clean rather than treating it as an emergency</li><li>Check what is around that sensor: construction dust, a kitchen, a dock door, or a return air path</li><li>Clean per the manufacturer procedure rather than using compressed air</li><li>Run a sensitivity report afterwards and confirm the sensor is back within its listed range</li><li>Record the sensitivity result, because that record is what an inspection asks to see</li></ol>
+      <h3 id="c14">Smoke Detector Excessively Dirty: Device trouble</h3>
+      <p>The sensor&#x27;s average value has reached the higher threshold. Compensation has run out and the sensor is now a false alarm risk.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Treat this as needing action now, since the next event is likely an unwanted alarm out of hours</li><li>Clean or replace the sensor per the manufacturer procedure</li><li>Run a sensitivity report and confirm the reading is back within the listed range</li><li>Replace rather than clean again if it returns quickly</li><li>Look hard at the environment, because a sensor that dirties fast is reporting the room rather than itself</li></ol>
+      <h3 id="c15">Almost Dirty: Device trouble</h3>
+      <p>A TrueAlarm sensor close to the dirty threshold can be made to report as though it were already dirty. This exists so you can see what is coming while you are already on site.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Use this deliberately before a maintenance visit to pull up every sensor approaching dirty, so one trip covers them all</li><li>Clean the sensors it identifies during the same visit rather than returning later</li><li>Run sensitivity reports and record the readings</li><li>Remember to turn the feature off afterwards if it was enabled only for planning</li><li>Treat a long almost dirty list as an environment question rather than a cleaning schedule question</li></ol>
+      <h3 id="c16">Expired Trouble: Device trouble</h3>
+      <p>A CO sensor has reached its expiration. CO sensing elements have a fixed service life and are not listed past it.</p>
+      <p><strong>What to check, in order</strong></p>
+      <ol><li>Replace the sensor or its CO element, since an expired element cannot be cleaned or reset back into service</li><li>Check the rest of the site for CO sensors of the same vintage, because they were usually installed together</li><li>Record the replacement date so the next expiry is planned rather than discovered</li><li>Test the replacement per the manufacturer procedure and confirm the point returns to normal</li></ol>
+      <h2>Free in LoopWatt, offline</h2>
+      <p>These notes come from the reference library inside LoopWatt, the offline iPhone and iPad toolkit for fire alarm technicians. The library is free in the app, with no account, and it works with no signal, which is where most of these codes show up.</p>
+
+      <div class="refCta">
+        <strong>Carry the Simplex codes on site, with no signal</strong>
+        <p>LoopWatt keeps the codes, the checks in order, and the safety notes on your phone. No account, no ads, no tracking.</p>
+        <a class="btn" href="https://apps.apple.com/us/app/id6790129179">Get LoopWatt on the App Store</a>
+      </div>
+      <h2>Questions people ask</h2>
+      <div class="faq">
+        <h3>What does No answer mean on a Simplex panel?</h3>
+        <p>The device is not responding on its channel. The panel is polling that address and nothing comes back. First check: Note the channel and address from the point label before walking anywhere.</p>
+        <h3>What does Duplicate device mean on a Simplex panel?</h3>
+        <p>Two devices on the channel have the same address. Both answer the same poll and the panel cannot tell them apart. First check: Treat this as the cause of any intermittent or wandering faults on that channel, because duplicates present exactly that way.</p>
+        <h3>What does Wrong device mean on a Simplex panel?</h3>
+        <p>The channel detects a device programmed as the wrong device type. The panel expects one thing and something else answered. First check: Check the device physically installed against what the point is programmed as.</p>
+        <h3>Is there an app with Simplex trouble codes that works offline?</h3>
+        <p>Yes. LoopWatt for iPhone and iPad carries the Simplex trouble messages with the checks in order in its free reference library, and it works with no signal.</p>
+      </div>
+      <p class="mt-3" style="font-size:.85em;color:#475569">LoopWatt is a field aid, not a substitute for the manufacturer&#x27;s manual, the governing codes, or the authority having jurisdiction. Codes, wording and menus change by model and firmware; the manual for the installed equipment governs. Simplex is a trademark of its owner. ThrasherApps is not affiliated with, endorsed by, or sponsored by Simplex.</p>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="container">
+      <div>© 2026 ThrasherApps.com</div>
+      <div class="mt-2">
+        <a href="/loopwatt/">LoopWatt</a> ·
+        <a href="/loopwatt/privacy.html">Privacy</a> ·
+        <a href="/loopwatt/terms.html">Terms</a> ·
+        <a href="/loopwatt/support.html">Support</a>
+      </div>
+    </div>
+  </footer>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b89f3a0b9dd94ecb991c6e31aae799f8"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
