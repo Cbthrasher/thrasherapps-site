@@ -4,8 +4,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="apple-itunes-app" content="app-id=6740597739" />
-  <title>Gasboy Error Codes: Atlas Dispensers and Islander PRIME | DropTubeBuilder field reference</title>
-  <meta name="description" content="Gasboy error codes for Atlas 9800 commercial and Atlas 8800 retail dispensers and Islander PRIME fleet terminals. What each code means and what to check first, from Gasboy's own service manuals." />
+  <title>Gasboy Error Codes: Atlas, CFN and Islander PRIME | DropTubeBuilder field reference</title>
+  <meta name="description" content="Gasboy error codes for Atlas 9800 and 8800 dispensers, CFN Site Controller III, Island Card Readers, pump control units and Islanders, and Islander PRIME. What each means and what to check, from Gasboy's manuals." />
   <link rel="canonical" href="https://thrasherapps.com/droptubebuilder/reference/gasboy-error-codes.html" />
   <link rel="stylesheet" href="/assets/site.css">
   <style>
@@ -90,6 +90,22 @@
     },
     {
       "@type": "Question",
+      "name": "What does CRC, DIE or NOR mean on a Gasboy CFN PRINT DIAGNOSTICS printout?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "They are device error counts. CRC is a message that arrived corrupted, DIE means the device went down (for a tank monitor, the number of communication losses), and NOR means the device did not respond. Climbing counts point at the RS-485 loop wiring, junction box, loop jumpers or the device itself."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does SCIII Dual RAM is not working mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Error when the CFN3 application starts: SCIII Dual RAM is not working, so the site controller will not communicate with the PC. Check the board set is seated, shadow ROM is disabled in the PC BIOS, and switch S2 on the SC Comm CPU matches SC3.INI, default D0000."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Does the Gasboy Islander PRIME show error codes?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -116,23 +132,28 @@
   <section class="section">
     <div class="container">
       <div class="crumb"><a href="/droptubebuilder/reference/">DropTubeBuilder reference</a> · <a href="/droptubebuilder/reference/gasboy-error-codes.html">Gasboy</a></div>
-      <h1 class="h2">Gasboy Error Codes: Atlas Dispensers and Islander PRIME</h1>
-      <p class="lead">Gasboy Atlas dispenser error codes and Islander PRIME faults, 59 in all, written for the technician at the dispenser: what the code means and the checks in order, from Gasboy's own manuals.</p>
+      <h1 class="h2">Gasboy Error Codes: Atlas, CFN and Islander PRIME</h1>
+      <p class="lead">Gasboy Atlas dispenser codes, CFN site controller and island problems and Islander PRIME faults, 109 in all, written for the technician on site: what it means and the checks in order, from Gasboy's own manuals.</p>
       <div class="refTop">
         <div class="refTopText">
           <strong>Offline in the app</strong>
-          <p>The same Gasboy checklists are in DropTubeBuilder's Error Codes library, next to Gilbarco, Wayne, Veeder-Root and Franklin, and they work with no signal. Searchable by code number or keyword.</p>
+          <p>The same Gasboy Atlas and Islander PRIME checklists are in DropTubeBuilder's Error Codes library, next to Gilbarco, Wayne, Veeder-Root and Franklin, and they work with no signal. CFN and FuelMaster arrive in the next app update.</p>
         </div>
         <a class="btn" href="https://apps.apple.com/us/app/id6740597739">Get DropTubeBuilder on the App Store</a>
       </div>
       <div class="refFacts">
         <h2>Which page is yours</h2>
-        <p>Every checklist puts the most likely cause first, the order Gasboy's own troubleshooting tables rank them, and gives the numbers to judge by: test point voltages, LED meanings, fuse sizes, switch and jumper settings, menu codes and part numbers.</p>
+        <p>Atlas checklists put the most likely cause first, the order Gasboy's own troubleshooting tables rank them. Islander PRIME and CFN checklists follow the order Gasboy's manuals give. All of them give the numbers to judge by: test point voltages, LED meanings, fuse sizes, switch and jumper settings, menu codes and part numbers.</p>
+        <p>FuelMaster is a Syn-Tech Systems product, not Gasboy: see <a href="/droptubebuilder/reference/fuelmaster-error-codes.html">FuelMaster error messages</a>.</p>
         <div class="wrap"><table>
           <tr><td><strong>On the equipment</strong></td><td><strong>Page</strong></td></tr>
           <tr><td>Atlas 9800 series commercial pump or dispenser (9820, 9840, 9850, 9852, 9853, K models, DEF, E85): two or three digit code on the LCD after a sale ends</td><td><a href="/droptubebuilder/reference/gasboy-atlas-9800-commercial.html">Atlas 9800 commercial, 16 codes</a></td></tr>
           <tr><td>Atlas 8800 series retail electronic pump or dispenser on a two-wire POS: code on the display</td><td><a href="/droptubebuilder/reference/gasboy-atlas-8800-retail.html">Atlas 8800 retail, 24 codes</a></td></tr>
           <tr><td>Islander PRIME fleet terminal, SiteOmat or Fleet Head Office: a symptom, not a number</td><td><a href="/droptubebuilder/reference/gasboy-islander-prime.html">Islander PRIME, 19 faults</a></td></tr>
+          <tr><td>CFN Site Controller III (PC with CFN3): error at CFN3 start up, loops down, battery LED, Comm CPU LEDs</td><td><a href="/droptubebuilder/reference/gasboy-cfn-site-controller-iii.html">CFN Site Controller III, 9 problems</a></td></tr>
+          <tr><td>CFN PRINT DIAGNOSTICS;A printout: CRC, DIE, NOR, PIN, RDE or an NB code against a device</td><td><a href="/droptubebuilder/reference/gasboy-cfn-diagnostic-codes.html">CFN diagnostic codes, 18 codes</a></td></tr>
+          <tr><td>CFN Island Card Reader or pedestal pump control unit: OUT OF SERVICE, BAD CARD, pump will not reset, wrong quantity</td><td><a href="/droptubebuilder/reference/gasboy-cfn-card-reader-pump-control.html">CFN card reader and pump control, 12 problems</a></td></tr>
+          <tr><td>CFN Islander or Islander II island post</td><td><a href="/droptubebuilder/reference/gasboy-cfn-islander.html">CFN Islander, 11 problems</a></td></tr>
         </table></div>
       </div>
       <div class="refFacts">
@@ -168,15 +189,37 @@
         </table></div>
       </div>
       <div class="refFacts">
+        <h2>CFN codes and problems seen most</h2>
+        <div class="wrap"><table>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-cfn-diagnostic-codes.html#crc"><strong>CRC</strong></a> Bad cyclical redundancy check: a message from the console, card or gate reader, pump control unit or tank monitor arrived corrupted. The count shows on PRINT DIAGNOSTICS;A.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-cfn-diagnostic-codes.html#die"><strong>DIE</strong></a> Device went down: the console, card or gate reader or pump control unit dropped off the loop. For a tank monitor the DIE figure is the number of communication losses.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-cfn-diagnostic-codes.html#nor"><strong>NOR</strong></a> No response: the site controller sent to the device and nothing came back.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-cfn-diagnostic-codes.html#rde"><strong>RDE</strong></a> Card read errors from the console or card reader.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-cfn-diagnostic-codes.html#nbd"><strong>NBD</strong></a> Power failure at the pump control unit.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-cfn-card-reader-pump-control.html#out-of-service-on-the-icr"><strong>OUT OF SERVICE on the ICR</strong></a> OUT OF SERVICE shows on the Island Card Reader.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-cfn-card-reader-pump-control.html#bad-card-or-read-error"><strong>BAD CARD or READ ERROR</strong></a> The reader responds wrongly to cards: BAD CARD, READ ERROR, or no response at all.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-cfn-site-controller-iii.html#sciii-dual-ram-is-not-working"><strong>SCIII Dual RAM is not working</strong></a> Error when the CFN3 application starts: SCIII Dual RAM is not working, so the site controller will not communicate with the PC.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-cfn-site-controller-iii.html#read-timeout-inctl-outctl"><strong>Read timeout, inctl outctl</strong></a> Error when the CFN3 application starts: Read timeout, inctl=XXXX outctl=XXXX. The PC is booted and running but every loop device is down.</td></tr>
+        </table></div>
+      </div>
+      <div class="refFacts">
         <h2>Before you reset anything</h2>
         <p>A Master Reset on an Atlas erases programming, configuration and totals. Gasboy warns against resetting as a first step because it hides what the LEDs and voltages would have shown, and says repeated resets mean a hardware or software fault. Record totals and settings, read the LEDs, take the measurements, then reset only where the checklist calls for it.</p>
       </div>
-      <p style="font-size:.85em;color:#475569">Source: Gasboy MDE-4334K, Atlas Start-up and Service Manual, Commercial and Retail Series (October 2021): the error code lists on pages 4-28 and 4-44, and Table 4 on pages 7-7 and 7-8, which ranks the causes of each code from A, most likely, to D. Board test points, LEDs, fuses and switch settings come from sections 4 and 5 of the same manual. Source: Gasboy MDE-5411B, Islander PRIME Installation Manual (February 2020, software 6.4.410.XX), section 8, Troubleshooting, Tables 23 to 29. Each fault lists the manual's probable causes and checks in the order the manual gives them.</p>
+      <p style="font-size:.85em;color:#475569">Source: Gasboy MDE-4334K, Atlas Start-up and Service Manual, Commercial and Retail Series (October 2021): the error code lists on pages 4-28 and 4-44, and Table 4 on pages 7-7 and 7-8, which ranks the causes of each code from A, most likely, to D. Board test points, LEDs, fuses and switch settings come from sections 4 and 5 of the same manual. Source: Gasboy MDE-5411B, Islander PRIME Installation Manual (February 2020, software 6.4.410.XX), section 8, Troubleshooting, Tables 23 to 29. Each fault lists the manual's probable causes and checks in the order the manual gives them. Source: Gasboy C01759, CFN Diagnostic Manual for Site Controller I, II and III, Islander and Islander II (Rev. 03/19/04): the problems tables in sections 4 (Island Card Reader), 6 (Pump Control Unit), 12 (Site Controller III) and 13 (CFN Islander), and Gasboy MDE-4479, CFN III Quick Reference v3.4 (August 2005), pages 19 to 22. Checks follow the order the manual's tables give them.</p>
       <div class="refToc mt-4"><strong>More reference</strong><br>
         <a href="/droptubebuilder/reference/fe-petro-magvfc.html">FE Petro MagVFC Fault and Status Codes</a>
         <a href="/droptubebuilder/reference/franklin-incon-evo.html">Franklin INCON EVO 550 and EVO 5000 Alarms</a>
+        <a href="/droptubebuilder/reference/fuelmaster-error-codes.html">FuelMaster Error Messages and Troubleshooting</a>
+        <a href="/droptubebuilder/reference/fuelmaster-fmlive-unit-messages.html">FuelMaster FMLive Unit Message Codes</a>
+        <a href="/droptubebuilder/reference/fuelmaster-fmu-messages.html">FuelMaster FMU Error Messages</a>
+        <a href="/droptubebuilder/reference/fuelmaster-pulser-count-problems.html">FuelMaster Pulser and Count Problems</a>
         <a href="/droptubebuilder/reference/gasboy-atlas-8800-retail.html">Gasboy Atlas 8800 Retail Error Codes</a>
         <a href="/droptubebuilder/reference/gasboy-atlas-9800-commercial.html">Gasboy Atlas 9800 Commercial Error Codes</a>
+        <a href="/droptubebuilder/reference/gasboy-cfn-diagnostic-codes.html">Gasboy CFN Diagnostic Error Codes: CRC, DIE, NOR and NB Codes</a>
+        <a href="/droptubebuilder/reference/gasboy-cfn-card-reader-pump-control.html">Gasboy CFN Island Card Reader and Pump Control Unit Problems</a>
+        <a href="/droptubebuilder/reference/gasboy-cfn-islander.html">Gasboy CFN Islander Problems</a>
+        <a href="/droptubebuilder/reference/gasboy-cfn-site-controller-iii.html">Gasboy CFN Site Controller III Problems</a>
         <a href="/droptubebuilder/reference/gasboy-islander-prime.html">Gasboy Islander PRIME Fault Codes</a>
         <a href="/droptubebuilder/reference/gilbarco-500-series.html">Gilbarco 500 Series Dispenser Error Codes</a>
         <a href="/droptubebuilder/reference/gilbarco-700-series.html">Gilbarco 700 Series Dispenser Error Codes</a>
@@ -194,8 +237,16 @@
         <strong>More in the DropTubeBuilder reference</strong>
         <a href="/droptubebuilder/reference/fe-petro-magvfc.html">FE Petro MagVFC Fault and Status Codes</a>
         <a href="/droptubebuilder/reference/franklin-incon-evo.html">Franklin INCON EVO 550 and EVO 5000 Alarms</a>
+        <a href="/droptubebuilder/reference/fuelmaster-error-codes.html">FuelMaster Error Messages and Troubleshooting</a>
+        <a href="/droptubebuilder/reference/fuelmaster-fmlive-unit-messages.html">FuelMaster FMLive Unit Message Codes</a>
+        <a href="/droptubebuilder/reference/fuelmaster-fmu-messages.html">FuelMaster FMU Error Messages</a>
+        <a href="/droptubebuilder/reference/fuelmaster-pulser-count-problems.html">FuelMaster Pulser and Count Problems</a>
         <a href="/droptubebuilder/reference/gasboy-atlas-8800-retail.html">Gasboy Atlas 8800 Retail Error Codes</a>
         <a href="/droptubebuilder/reference/gasboy-atlas-9800-commercial.html">Gasboy Atlas 9800 Commercial Error Codes</a>
+        <a href="/droptubebuilder/reference/gasboy-cfn-diagnostic-codes.html">Gasboy CFN Diagnostic Error Codes: CRC, DIE, NOR and NB Codes</a>
+        <a href="/droptubebuilder/reference/gasboy-cfn-card-reader-pump-control.html">Gasboy CFN Island Card Reader and Pump Control Unit Problems</a>
+        <a href="/droptubebuilder/reference/gasboy-cfn-islander.html">Gasboy CFN Islander Problems</a>
+        <a href="/droptubebuilder/reference/gasboy-cfn-site-controller-iii.html">Gasboy CFN Site Controller III Problems</a>
         <a href="/droptubebuilder/reference/gasboy-islander-prime.html">Gasboy Islander PRIME Fault Codes</a>
         <a href="/droptubebuilder/reference/gilbarco-500-series.html">Gilbarco 500 Series Dispenser Error Codes</a>
         <a href="/droptubebuilder/reference/gilbarco-700-series.html">Gilbarco 700 Series Dispenser Error Codes</a>

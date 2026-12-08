@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-itunes-app" content="app-id=6740597739" />
+  <title>FuelMaster Error Messages and Troubleshooting | DropTubeBuilder field reference</title>
+  <meta name="description" content="FuelMaster error messages and troubleshooting: FMU display messages, FMLive unit message codes and pulser count problems, with Syn-Tech's causes and fixes. ProKee, odometer, hose shutdown, config error." />
+  <link rel="canonical" href="https://thrasherapps.com/droptubebuilder/reference/fuelmaster-error-codes.html" />
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    .refEntry{background:#fff;border:1px solid #E5E7EB;border-radius:12px;padding:16px 18px;margin:16px 0}
+    .refEntry h2{margin:0 0 4px 0;font-size:1.15em}
+    .refTag{display:inline-block;font-size:.78em;font-weight:700;color:#007AFF;background:#EFF6FF;border-radius:999px;padding:2px 10px;margin-bottom:8px}
+    .refLabel{font-size:.75em;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#475569;margin-top:10px}
+    .refEntry p{margin:4px 0;white-space:pre-wrap}
+    .refToc{background:#fff;border:1px solid #E5E7EB;border-radius:12px;padding:14px 18px}
+    .refToc a{display:inline-block;margin:3px 12px 3px 0;font-size:.92em}
+    .refCta{background:#0F172A;color:#fff;border-radius:12px;padding:18px;margin:24px 0}
+    .refCta a.btn{background:#007AFF;color:#fff;border:0}
+    .refCta p{color:#CBD5E1;margin:6px 0 12px}
+    .refTop{display:flex;gap:14px;align-items:center;flex-wrap:wrap;justify-content:space-between;
+      background:#EFF6FF;border:1px solid #BFDBFE;border-radius:12px;padding:14px 16px;margin:14px 0}
+    .refTop p{margin:4px 0 0 0;font-size:.93em;color:#1E3A5F}
+    .refTop strong{font-size:.78em;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#1D4ED8}
+    .refTop .refTopText{flex:1 1 380px;min-width:260px}
+    .refTop a.btn{flex:0 0 auto;background:#007AFF;color:#fff;border:0}
+    .refSiblings,.refCross{background:#fff;border:1px solid #E5E7EB;border-radius:12px;padding:14px 18px;margin:16px 0}
+    .refSiblings strong,.refCross strong{display:block;font-size:.78em;font-weight:800;letter-spacing:.05em;
+      text-transform:uppercase;color:#475569;margin-bottom:6px}
+    .refSiblings a,.refCross a{display:inline-block;margin:3px 14px 3px 0;font-size:.92em}
+    @media (max-width:520px){.refTop{flex-direction:column;align-items:stretch}.refTop a.btn{width:100%;text-align:center}}
+    .crumb{font-size:.9em;color:#475569;margin-bottom:6px}
+  
+    .refPermalink{margin-left:.5rem;font-weight:400;text-decoration:none;opacity:0;
+      transition:opacity .12s;color:#2563EB;font-size:.8em}
+    .refEntry:hover .refPermalink,.refPermalink:focus{opacity:1}
+    .refStep{margin:4px 0 4px 0}
+    .refFacts{background:#fff;border:1px solid #E5E7EB;border-radius:12px;padding:14px 18px;margin:16px 0}
+    .refFacts h2{font-size:1.05em;margin:0 0 6px 0}
+    .refFacts table{border-collapse:collapse;width:100%;font-size:.92em}
+    .refFacts td,.refFacts th{border-top:1px solid #E5E7EB;padding:6px 8px;text-align:left;vertical-align:top}
+    .refFacts .wrap{overflow-x:auto}
+  </style>
+<!-- gasboy-faq (scripts/build_gasboy_pages.py) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does UNABLE TO CORRECTLY READ KEY mean on a FuelMaster?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The FMU could not read the ProKee: UNABLE TO CORRECTLY READ KEY, REINSERT TO RE-TRY OPERATION. Reinsert the ProKee and hold it in for about a second, check for a pin stuck in the reader guides, and reseat the reader ribbon cable."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why did a FuelMaster hose shut down?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "HOSE HAS BEEN SHUT DOWN means a supervisor disabled the hose or it hit the zero quantity limit, activated that many times in a row with no fuel counted, which usually points at the pulser. Run a Counts Test to prove the FMU, the pulser and the wiring."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do I do at FuelMaster CONFIGURATION ERROR SYSTEM SHUTDOWN?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Enter 3A3, then answer NO at RESET CONFIGURATION DATA so the FMU uses the configuration stored in EEPROM. YES erases it. If the error returns, call Syn-Tech's Customer Satisfaction Center at 1 800 888 9136 extension 2."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is FuelMaster made by Gasboy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. FuelMaster is made by Syn-Tech Systems. Gasboy's own fleet systems are CFN, Islander and Islander PRIME."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/">ThrasherApps</a>
+      <nav class="nav-links">
+        <a href="/">Home</a>
+        <a href="/apps.html">Apps</a>
+        <a href="/droptubebuilder/">DropTubeBuilder</a>
+        <a href="/droptubebuilder/reference/">Reference</a>
+        <a href="/droptubebuilder/support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container">
+      <div class="crumb"><a href="/droptubebuilder/reference/">DropTubeBuilder reference</a> · <a href="/droptubebuilder/reference/fuelmaster-error-codes.html">FuelMaster</a></div>
+      <h1 class="h2">FuelMaster Error Messages and Troubleshooting</h1>
+      <p class="lead">FuelMaster fleet fuel system messages and problems, 47 in all, from Syn-Tech's own manuals and bulletins: what each means and what to check.</p>
+      <div class="refTop">
+        <div class="refTopText">
+          <strong>Offline in the app</strong>
+          <p>These FuelMaster checklists arrive in DropTubeBuilder's Error Codes library in the next app update. Gilbarco, Wayne, Gasboy, Veeder-Root and Franklin are in the app today, and they work with no signal.</p>
+        </div>
+        <a class="btn" href="https://apps.apple.com/us/app/id6740597739">Get DropTubeBuilder on the App Store</a>
+      </div>
+      <div class="refFacts">
+        <h2>Which page is yours</h2>
+        <p>FuelMaster is Syn-Tech Systems' fleet fuel management system: the FMU (fuel management unit, such as the FMU 2500 Classic and Plus, 3000 and 3500) at the island, ProKee and AIM2 vehicle ID, and the FuelMaster or FMLive software at the office. Syn-Tech's Customer Satisfaction Center is 1 800 888 9136 extension 2.</p>
+        <div class="wrap"><table>
+          <tr><td><strong>What you see</strong></td><td><strong>Page</strong></td></tr>
+          <tr><td>A message on the FMU display, such as UNABLE TO CORRECTLY READ KEY or HOSE HAS BEEN SHUT DOWN</td><td><a href="/droptubebuilder/reference/fuelmaster-fmu-messages.html">FMU display messages, 17 messages</a></td></tr>
+          <tr><td>A message code in FMLive, such as DISPENSER_ERROR or SUPERCAP_BAD</td><td><a href="/droptubebuilder/reference/fuelmaster-fmlive-unit-messages.html">FMLive unit messages, 23 codes</a></td></tr>
+          <tr><td>Wrong, missing or extra gallons, or a hose shut down on zero quantity</td><td><a href="/droptubebuilder/reference/fuelmaster-pulser-count-problems.html">Pulser and count problems, 7 problems</a></td></tr>
+        </table></div>
+      </div>
+      <div class="refFacts">
+        <h2>FMU messages seen most</h2>
+        <div class="wrap"><table>
+          <tr><td><a href="/droptubebuilder/reference/fuelmaster-fmu-messages.html#unable-to-correctly-read-key"><strong>UNABLE TO CORRECTLY READ KEY</strong></a> The FMU could not read the ProKee: UNABLE TO CORRECTLY READ KEY, REINSERT TO RE-TRY OPERATION.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/fuelmaster-fmu-messages.html#odometer-too-high-or-too-low"><strong>ODOMETER TOO HIGH or TOO LOW</strong></a> The odometer or hour meter entered is outside the range the FMU expects from the last reading on the key and the range encoded on it.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/fuelmaster-fmu-messages.html#hose-has-been-shut-down"><strong>HOSE HAS BEEN SHUT DOWN</strong></a> The hose is unavailable: HOSE HAS BEEN SHUT DOWN, PLEASE ALERT SUPERVISOR.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/fuelmaster-fmu-messages.html#configuration-error-system-shutdown"><strong>CONFIGURATION ERROR, SYSTEM SHUTDOWN</strong></a> CONFIGURATION ERROR . . . SYSTEM SHUTDOWN! The FMU misread the site configuration stored in EEPROM during its power up self test.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/fuelmaster-fmu-messages.html#fmu-transaction-memory-full"><strong>FMU TRANSACTION MEMORY FULL</strong></a> FMU TRANSACTION MEMORY FULL, PLEASE ALERT SUPERVISOR: no more transactions can be stored.</td></tr>
+        </table></div>
+      </div>
+      <div class="refFacts">
+        <h2>FMLive codes seen most</h2>
+        <div class="wrap"><table>
+          <tr><td><a href="/droptubebuilder/reference/fuelmaster-fmlive-unit-messages.html#position-zero-quantity-shutdown"><strong>POSITION_ZERO_QUANTITY_SHUTDOWN</strong></a> Severity most. The fueling position logged enough zero quantity transactions in a row to hit the limit set in FMLive and shut itself down.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/fuelmaster-fmlive-unit-messages.html#dispenser-error"><strong>DISPENSER_ERROR</strong></a> Severity moderate. The Mechanical Pump Control (MPC) or the electronic dispenser interface reported an error.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/fuelmaster-fmlive-unit-messages.html#supercap-bad"><strong>SUPERCAP_BAD</strong></a> Severity most. The supercap, which lets the EAPro shut down cleanly on a power loss, is not holding a charge.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/fuelmaster-fmlive-unit-messages.html#printer-fail"><strong>PRINTER_FAIL</strong></a> Severity moderate. The receipt printer could not print.</td></tr>
+        </table></div>
+      </div>
+      <div class="refFacts">
+        <h2>Before you reinitialize anything</h2>
+        <p>At CONFIGURATION ERROR, Syn-Tech says always answer NO to RESET CONFIGURATION DATA, so the FMU keeps the site setup stored in EEPROM. YES loads the factory default and erases it. If the error comes back, call Syn-Tech's Customer Satisfaction Center.</p>
+      </div>
+      <p style="font-size:.85em;color:#475569">Source: Syn-Tech Systems, FuelMaster FM-011 Site Operations Manual, Section VIII, Error Messages and Troubleshooting; FMLive Unit Messages v10.12; Product Bulletin PB-174, Pulse Characteristics and Troubleshooting (June 2023). FuelMaster is a Syn-Tech Systems product, not a Gasboy one.</p>
+      <div class="refToc mt-4"><strong>More reference</strong><br>
+        <a href="/droptubebuilder/reference/fe-petro-magvfc.html">FE Petro MagVFC Fault and Status Codes</a>
+        <a href="/droptubebuilder/reference/franklin-incon-evo.html">Franklin INCON EVO 550 and EVO 5000 Alarms</a>
+        <a href="/droptubebuilder/reference/fuelmaster-fmlive-unit-messages.html">FuelMaster FMLive Unit Message Codes</a>
+        <a href="/droptubebuilder/reference/fuelmaster-fmu-messages.html">FuelMaster FMU Error Messages</a>
+        <a href="/droptubebuilder/reference/fuelmaster-pulser-count-problems.html">FuelMaster Pulser and Count Problems</a>
+        <a href="/droptubebuilder/reference/gasboy-atlas-8800-retail.html">Gasboy Atlas 8800 Retail Error Codes</a>
+        <a href="/droptubebuilder/reference/gasboy-atlas-9800-commercial.html">Gasboy Atlas 9800 Commercial Error Codes</a>
+        <a href="/droptubebuilder/reference/gasboy-cfn-diagnostic-codes.html">Gasboy CFN Diagnostic Error Codes: CRC, DIE, NOR and NB Codes</a>
+        <a href="/droptubebuilder/reference/gasboy-cfn-card-reader-pump-control.html">Gasboy CFN Island Card Reader and Pump Control Unit Problems</a>
+        <a href="/droptubebuilder/reference/gasboy-cfn-islander.html">Gasboy CFN Islander Problems</a>
+        <a href="/droptubebuilder/reference/gasboy-cfn-site-controller-iii.html">Gasboy CFN Site Controller III Problems</a>
+        <a href="/droptubebuilder/reference/gasboy-error-codes.html">Gasboy Error Codes: Atlas, CFN and Islander PRIME</a>
+        <a href="/droptubebuilder/reference/gasboy-islander-prime.html">Gasboy Islander PRIME Fault Codes</a>
+        <a href="/droptubebuilder/reference/gilbarco-500-series.html">Gilbarco 500 Series Dispenser Error Codes</a>
+        <a href="/droptubebuilder/reference/gilbarco-700-series.html">Gilbarco 700 Series Dispenser Error Codes</a>
+        <a href="/droptubebuilder/reference/gilbarco-encore-300.html">Gilbarco Encore 300 Error Codes</a>
+        <a href="/droptubebuilder/reference/guardian-spgc-220-single-phase.html">Guardian SPGC-220 (single-phase) Fault and Status Codes</a>
+        <a href="/droptubebuilder/reference/how-to-clear-veeder-root-alarm.html">How to clear a Veeder-Root alarm</a>
+        <a href="/droptubebuilder/reference/veeder-root-tls-300.html">Veeder-Root TLS-300 Alarm Codes</a>
+        <a href="/droptubebuilder/reference/veeder-root-tls-350.html">Veeder-Root TLS-350 Alarm Codes</a>
+        <a href="/droptubebuilder/reference/veeder-root-tls-450.html">Veeder-Root TLS-450 Alarm Codes</a>
+        <a href="/droptubebuilder/reference/veeder-root-tls-450-plus.html">Veeder-Root TLS-450 PLUS Alarm Codes</a>
+        <a href="/droptubebuilder/reference/veeder-root-tls4.html">Veeder-Root TLS4 and TLS-4i Alarm Codes</a>
+        <a href="/droptubebuilder/reference/wayne-ovation.html">Wayne Ovation Dispenser Error Codes</a>
+      </div>
+      <div class="refSiblings">
+        <strong>More in the DropTubeBuilder reference</strong>
+        <a href="/droptubebuilder/reference/fe-petro-magvfc.html">FE Petro MagVFC Fault and Status Codes</a>
+        <a href="/droptubebuilder/reference/franklin-incon-evo.html">Franklin INCON EVO 550 and EVO 5000 Alarms</a>
+        <a href="/droptubebuilder/reference/fuelmaster-fmlive-unit-messages.html">FuelMaster FMLive Unit Message Codes</a>
+        <a href="/droptubebuilder/reference/fuelmaster-fmu-messages.html">FuelMaster FMU Error Messages</a>
+        <a href="/droptubebuilder/reference/fuelmaster-pulser-count-problems.html">FuelMaster Pulser and Count Problems</a>
+        <a href="/droptubebuilder/reference/gasboy-atlas-8800-retail.html">Gasboy Atlas 8800 Retail Error Codes</a>
+        <a href="/droptubebuilder/reference/gasboy-atlas-9800-commercial.html">Gasboy Atlas 9800 Commercial Error Codes</a>
+        <a href="/droptubebuilder/reference/gasboy-cfn-diagnostic-codes.html">Gasboy CFN Diagnostic Error Codes: CRC, DIE, NOR and NB Codes</a>
+        <a href="/droptubebuilder/reference/gasboy-cfn-card-reader-pump-control.html">Gasboy CFN Island Card Reader and Pump Control Unit Problems</a>
+        <a href="/droptubebuilder/reference/gasboy-cfn-islander.html">Gasboy CFN Islander Problems</a>
+        <a href="/droptubebuilder/reference/gasboy-cfn-site-controller-iii.html">Gasboy CFN Site Controller III Problems</a>
+        <a href="/droptubebuilder/reference/gasboy-error-codes.html">Gasboy Error Codes: Atlas, CFN and Islander PRIME</a>
+        <a href="/droptubebuilder/reference/gasboy-islander-prime.html">Gasboy Islander PRIME Fault Codes</a>
+        <a href="/droptubebuilder/reference/gilbarco-500-series.html">Gilbarco 500 Series Dispenser Error Codes</a>
+        <a href="/droptubebuilder/reference/gilbarco-700-series.html">Gilbarco 700 Series Dispenser Error Codes</a>
+        <a href="/droptubebuilder/reference/gilbarco-encore-300.html">Gilbarco Encore 300 Error Codes</a>
+        <a href="/droptubebuilder/reference/guardian-spgc-220-single-phase.html">Guardian SPGC-220 (single-phase) Fault and Status Codes</a>
+        <a href="/droptubebuilder/reference/how-to-clear-veeder-root-alarm.html">How to clear a Veeder-Root alarm</a>
+        <a href="/droptubebuilder/reference/veeder-root-tls-300.html">Veeder-Root TLS-300 Alarm Codes</a>
+        <a href="/droptubebuilder/reference/veeder-root-tls-350.html">Veeder-Root TLS-350 Alarm Codes</a>
+        <a href="/droptubebuilder/reference/veeder-root-tls-450.html">Veeder-Root TLS-450 Alarm Codes</a>
+        <a href="/droptubebuilder/reference/veeder-root-tls-450-plus.html">Veeder-Root TLS-450 PLUS Alarm Codes</a>
+        <a href="/droptubebuilder/reference/veeder-root-tls4.html">Veeder-Root TLS4 and TLS-4i Alarm Codes</a>
+        <a href="/droptubebuilder/reference/wayne-ovation.html">Wayne Ovation Dispenser Error Codes</a>
+      </div>
+      <div class="refCross">
+        <strong>Field references for other trades</strong>
+        <a href="/loopwatt/reference/">Fire alarm</a>
+        <a href="/fieldwatt/reference/">Solar PV</a>
+        <a href="/plugwatt/reference/">EV charging</a>
+        <a href="/storewatt/reference/">Battery storage</a>
+        <a href="/rackwatt/reference/">Data center</a>
+      </div>
+      <div class="refCta">
+        <strong>These notes come from DropTubeBuilder</strong>
+        <p>Reference notes from DropTubeBuilder, the offline field tool for fuel system technicians who cut overfill drop tubes, build tank charts and chase dispenser faults. It works with no cell signal, because the sites do not have any.</p>
+        <a class="btn" href="https://apps.apple.com/us/app/id6740597739">Get DropTubeBuilder on the App Store</a>
+      </div>
+      <p class="mt-3" style="font-size:.85em;color:#475569">These notes are a field aid, not a substitute for the governing codes, the stamped drawings, the authority having jurisdiction, or manufacturer manuals. Verify against the current documentation for your installed equipment.</p>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="container">
+      <div>© 2026 ThrasherApps.com</div>
+      <div class="mt-2">
+        <a href="/droptubebuilder/">DropTubeBuilder</a> ·
+        <a href="/droptubebuilder/privacy.html">Privacy</a> ·
+        <a href="/droptubebuilder/terms.html">Terms</a> ·
+        <a href="/droptubebuilder/support.html">Support</a>
+      </div>
+    </div>
+  </footer>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b89f3a0b9dd94ecb991c6e31aae799f8"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
