@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-itunes-app" content="app-id=6740597739" />
+  <title>Gasboy Error Codes: Atlas Dispensers and Islander PRIME | DropTubeBuilder field reference</title>
+  <meta name="description" content="Gasboy error codes for Atlas 9800 commercial and Atlas 8800 retail dispensers and Islander PRIME fleet terminals. What each code means and what to check first, from Gasboy's own service manuals." />
+  <link rel="canonical" href="https://thrasherapps.com/droptubebuilder/reference/gasboy-error-codes.html" />
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    .refEntry{background:#fff;border:1px solid #E5E7EB;border-radius:12px;padding:16px 18px;margin:16px 0}
+    .refEntry h2{margin:0 0 4px 0;font-size:1.15em}
+    .refTag{display:inline-block;font-size:.78em;font-weight:700;color:#007AFF;background:#EFF6FF;border-radius:999px;padding:2px 10px;margin-bottom:8px}
+    .refLabel{font-size:.75em;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#475569;margin-top:10px}
+    .refEntry p{margin:4px 0;white-space:pre-wrap}
+    .refToc{background:#fff;border:1px solid #E5E7EB;border-radius:12px;padding:14px 18px}
+    .refToc a{display:inline-block;margin:3px 12px 3px 0;font-size:.92em}
+    .refCta{background:#0F172A;color:#fff;border-radius:12px;padding:18px;margin:24px 0}
+    .refCta a.btn{background:#007AFF;color:#fff;border:0}
+    .refCta p{color:#CBD5E1;margin:6px 0 12px}
+    .refTop{display:flex;gap:14px;align-items:center;flex-wrap:wrap;justify-content:space-between;
+      background:#EFF6FF;border:1px solid #BFDBFE;border-radius:12px;padding:14px 16px;margin:14px 0}
+    .refTop p{margin:4px 0 0 0;font-size:.93em;color:#1E3A5F}
+    .refTop strong{font-size:.78em;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#1D4ED8}
+    .refTop .refTopText{flex:1 1 380px;min-width:260px}
+    .refTop a.btn{flex:0 0 auto;background:#007AFF;color:#fff;border:0}
+    .refSiblings,.refCross{background:#fff;border:1px solid #E5E7EB;border-radius:12px;padding:14px 18px;margin:16px 0}
+    .refSiblings strong,.refCross strong{display:block;font-size:.78em;font-weight:800;letter-spacing:.05em;
+      text-transform:uppercase;color:#475569;margin-bottom:6px}
+    .refSiblings a,.refCross a{display:inline-block;margin:3px 14px 3px 0;font-size:.92em}
+    @media (max-width:520px){.refTop{flex-direction:column;align-items:stretch}.refTop a.btn{width:100%;text-align:center}}
+    .crumb{font-size:.9em;color:#475569;margin-bottom:6px}
+  
+    .refPermalink{margin-left:.5rem;font-weight:400;text-decoration:none;opacity:0;
+      transition:opacity .12s;color:#2563EB;font-size:.8em}
+    .refEntry:hover .refPermalink,.refPermalink:focus{opacity:1}
+    .refStep{margin:4px 0 4px 0}
+    .refFacts{background:#fff;border:1px solid #E5E7EB;border-radius:12px;padding:14px 18px;margin:16px 0}
+    .refFacts h2{font-size:1.05em;margin:0 0 6px 0}
+    .refFacts table{border-collapse:collapse;width:100%;font-size:.92em}
+    .refFacts td,.refFacts th{border-top:1px solid #E5E7EB;padding:6px 8px;text-align:left;vertical-align:top}
+    .refFacts .wrap{overflow-x:auto}
+  </style>
+<!-- gasboy-faq (scripts/build_gasboy_pages.py) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Where does a Gasboy Atlas show its error code?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An Atlas 9800 commercial unit shows a two or three digit code at the left of the LCD for 2 seconds, alternating with 5 seconds of the last sale amount, until the next sale starts. Online to a CFN or TopKAT system the code is also sent back with the transaction. An Atlas 8800 retail unit shows its code on the display."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Gasboy Atlas error 55?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Power failure. The sale ended because power dropped. Check the power supply first: the DC to DC converter drops the power fail signal when its 24 volt input falls to 22 VDC or below."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Gasboy Atlas error 56?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pulser error. The pulser is the most likely cause; test it by substitution with power off, then its cable to the CPU. On DEF units air in the meter causes it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Gasboy Atlas error 57?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Timed out. With the timeout switch enabled, a standalone unit turns off a hose that sees no pulses for 4 minutes 15 seconds."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I master reset a Gasboy Atlas 8800?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Record totals and programming, isolate the unit at the D-Box, power off, put a jump jack on JP-1B on the side A main display, power up and wait for error code 40, remove the jump jack, reprogram the unit and bring it back on line at the D-Box. A Master Reset erases programming and totals, so Gasboy advises against it as a first step."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the Gasboy Islander PRIME show error codes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Islander PRIME faults show as symptoms at the terminal, in SiteOmat or in Fleet Head Office, such as a blank screen, a pump that will not fuel, or a card that is refused. Gasboy's troubleshooting tables list the causes and checks for each."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/">ThrasherApps</a>
+      <nav class="nav-links">
+        <a href="/">Home</a>
+        <a href="/apps.html">Apps</a>
+        <a href="/droptubebuilder/">DropTubeBuilder</a>
+        <a href="/droptubebuilder/reference/">Reference</a>
+        <a href="/droptubebuilder/support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container">
+      <div class="crumb"><a href="/droptubebuilder/reference/">DropTubeBuilder reference</a> · <a href="/droptubebuilder/reference/gasboy-error-codes.html">Gasboy</a></div>
+      <h1 class="h2">Gasboy Error Codes: Atlas Dispensers and Islander PRIME</h1>
+      <p class="lead">Gasboy Atlas dispenser error codes and Islander PRIME faults, 59 in all, written for the technician at the dispenser: what the code means and the checks in order, from Gasboy's own manuals.</p>
+      <div class="refTop">
+        <div class="refTopText">
+          <strong>Offline in the app</strong>
+          <p>The same Gasboy checklists are in DropTubeBuilder's Error Codes library, next to Gilbarco, Wayne, Veeder-Root and Franklin, and they work with no signal. Searchable by code number or keyword.</p>
+        </div>
+        <a class="btn" href="https://apps.apple.com/us/app/id6740597739">Get DropTubeBuilder on the App Store</a>
+      </div>
+      <div class="refFacts">
+        <h2>Which page is yours</h2>
+        <p>Every checklist puts the most likely cause first, the order Gasboy's own troubleshooting tables rank them, and gives the numbers to judge by: test point voltages, LED meanings, fuse sizes, switch and jumper settings, menu codes and part numbers.</p>
+        <div class="wrap"><table>
+          <tr><td><strong>On the equipment</strong></td><td><strong>Page</strong></td></tr>
+          <tr><td>Atlas 9800 series commercial pump or dispenser (9820, 9840, 9850, 9852, 9853, K models, DEF, E85): two or three digit code on the LCD after a sale ends</td><td><a href="/droptubebuilder/reference/gasboy-atlas-9800-commercial.html">Atlas 9800 commercial, 16 codes</a></td></tr>
+          <tr><td>Atlas 8800 series retail electronic pump or dispenser on a two-wire POS: code on the display</td><td><a href="/droptubebuilder/reference/gasboy-atlas-8800-retail.html">Atlas 8800 retail, 24 codes</a></td></tr>
+          <tr><td>Islander PRIME fleet terminal, SiteOmat or Fleet Head Office: a symptom, not a number</td><td><a href="/droptubebuilder/reference/gasboy-islander-prime.html">Islander PRIME, 19 faults</a></td></tr>
+        </table></div>
+      </div>
+      <div class="refFacts">
+        <h2>Atlas 9800 codes seen most</h2>
+        <div class="wrap"><table>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-atlas-9800-commercial.html#55"><strong>55</strong></a> Power failure. The sale ended because power dropped.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-atlas-9800-commercial.html#56"><strong>56</strong></a> Pulser error.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-atlas-9800-commercial.html#57"><strong>57</strong></a> Timed out.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-atlas-9800-commercial.html#58"><strong>58</strong></a> Limit cutoff. The sale reached its preset or card limit.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-atlas-9800-commercial.html#993"><strong>993</strong></a> Invalid calibration factor (DEF and E85 electronic calibration units): product not calibrated. A new sale will not start until this is cleared.</td></tr>
+        </table></div>
+      </div>
+      <div class="refFacts">
+        <h2>Atlas 8800 codes seen most</h2>
+        <div class="wrap"><table>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-atlas-8800-retail.html#11"><strong>11</strong></a> Communication loss error on the two-wire loop between the dispenser and the POS.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-atlas-8800-retail.html#20"><strong>20</strong></a> Pulser fail on a single hose.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-atlas-8800-retail.html#21"><strong>21</strong></a> Pulser fail on all hoses at once.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-atlas-8800-retail.html#31"><strong>31</strong></a> Totals data error. The stored totals failed their check.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-atlas-8800-retail.html#35"><strong>35</strong></a> Configuration data error.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-atlas-8800-retail.html#40"><strong>40</strong></a> Master Reset jumper in place.</td></tr>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-atlas-8800-retail.html#44"><strong>44</strong></a> Pump handle up at power up.</td></tr>
+        </table></div>
+      </div>
+      <div class="refFacts">
+        <h2>Islander PRIME faults seen most</h2>
+        <div class="wrap"><table>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-islander-prime.html#system-down"><strong>Why is the Islander PRIME screen blank with no input?</strong></a></td></tr>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-islander-prime.html#pump-does-not-fuel"><strong>Why won't the pump fuel on an Islander PRIME?</strong></a></td></tr>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-islander-prime.html#card-key-or-tag-refused"><strong>Why is a card, key or tag refused?</strong></a></td></tr>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-islander-prime.html#volume-stays-zero"><strong>Why does the volume stay at zero while fueling?</strong></a></td></tr>
+          <tr><td><a href="/droptubebuilder/reference/gasboy-islander-prime.html#all-pumps-show-warning"><strong>Why does every pump show a warning in SiteOmat?</strong></a></td></tr>
+        </table></div>
+      </div>
+      <div class="refFacts">
+        <h2>Before you reset anything</h2>
+        <p>A Master Reset on an Atlas erases programming, configuration and totals. Gasboy warns against resetting as a first step because it hides what the LEDs and voltages would have shown, and says repeated resets mean a hardware or software fault. Record totals and settings, read the LEDs, take the measurements, then reset only where the checklist calls for it.</p>
+      </div>
+      <p style="font-size:.85em;color:#475569">Source: Gasboy MDE-4334K, Atlas Start-up and Service Manual, Commercial and Retail Series (October 2021): the error code lists on pages 4-28 and 4-44, and Table 4 on pages 7-7 and 7-8, which ranks the causes of each code from A, most likely, to D. Board test points, LEDs, fuses and switch settings come from sections 4 and 5 of the same manual. Source: Gasboy MDE-5411B, Islander PRIME Installation Manual (February 2020, software 6.4.410.XX), section 8, Troubleshooting, Tables 23 to 29. Each fault lists the manual's probable causes and checks in the order the manual gives them.</p>
+      <div class="refToc mt-4"><strong>More reference</strong><br>
+        <a href="/droptubebuilder/reference/fe-petro-magvfc.html">FE Petro MagVFC Fault and Status Codes</a>
+        <a href="/droptubebuilder/reference/franklin-incon-evo.html">Franklin INCON EVO 550 and EVO 5000 Alarms</a>
+        <a href="/droptubebuilder/reference/gasboy-atlas-8800-retail.html">Gasboy Atlas 8800 Retail Error Codes</a>
+        <a href="/droptubebuilder/reference/gasboy-atlas-9800-commercial.html">Gasboy Atlas 9800 Commercial Error Codes</a>
+        <a href="/droptubebuilder/reference/gasboy-islander-prime.html">Gasboy Islander PRIME Fault Codes</a>
+        <a href="/droptubebuilder/reference/gilbarco-500-series.html">Gilbarco 500 Series Dispenser Error Codes</a>
+        <a href="/droptubebuilder/reference/gilbarco-700-series.html">Gilbarco 700 Series Dispenser Error Codes</a>
+        <a href="/droptubebuilder/reference/gilbarco-encore-300.html">Gilbarco Encore 300 Error Codes</a>
+        <a href="/droptubebuilder/reference/guardian-spgc-220-single-phase.html">Guardian SPGC-220 (single-phase) Fault and Status Codes</a>
+        <a href="/droptubebuilder/reference/how-to-clear-veeder-root-alarm.html">How to clear a Veeder-Root alarm</a>
+        <a href="/droptubebuilder/reference/veeder-root-tls-300.html">Veeder-Root TLS-300 Alarm Codes</a>
+        <a href="/droptubebuilder/reference/veeder-root-tls-350.html">Veeder-Root TLS-350 Alarm Codes</a>
+        <a href="/droptubebuilder/reference/veeder-root-tls-450.html">Veeder-Root TLS-450 Alarm Codes</a>
+        <a href="/droptubebuilder/reference/veeder-root-tls-450-plus.html">Veeder-Root TLS-450 PLUS Alarm Codes</a>
+        <a href="/droptubebuilder/reference/veeder-root-tls4.html">Veeder-Root TLS4 and TLS-4i Alarm Codes</a>
+        <a href="/droptubebuilder/reference/wayne-ovation.html">Wayne Ovation Dispenser Error Codes</a>
+      </div>
+      <div class="refSiblings">
+        <strong>More in the DropTubeBuilder reference</strong>
+        <a href="/droptubebuilder/reference/fe-petro-magvfc.html">FE Petro MagVFC Fault and Status Codes</a>
+        <a href="/droptubebuilder/reference/franklin-incon-evo.html">Franklin INCON EVO 550 and EVO 5000 Alarms</a>
+        <a href="/droptubebuilder/reference/gasboy-atlas-8800-retail.html">Gasboy Atlas 8800 Retail Error Codes</a>
+        <a href="/droptubebuilder/reference/gasboy-atlas-9800-commercial.html">Gasboy Atlas 9800 Commercial Error Codes</a>
+        <a href="/droptubebuilder/reference/gasboy-islander-prime.html">Gasboy Islander PRIME Fault Codes</a>
+        <a href="/droptubebuilder/reference/gilbarco-500-series.html">Gilbarco 500 Series Dispenser Error Codes</a>
+        <a href="/droptubebuilder/reference/gilbarco-700-series.html">Gilbarco 700 Series Dispenser Error Codes</a>
+        <a href="/droptubebuilder/reference/gilbarco-encore-300.html">Gilbarco Encore 300 Error Codes</a>
+        <a href="/droptubebuilder/reference/guardian-spgc-220-single-phase.html">Guardian SPGC-220 (single-phase) Fault and Status Codes</a>
+        <a href="/droptubebuilder/reference/how-to-clear-veeder-root-alarm.html">How to clear a Veeder-Root alarm</a>
+        <a href="/droptubebuilder/reference/veeder-root-tls-300.html">Veeder-Root TLS-300 Alarm Codes</a>
+        <a href="/droptubebuilder/reference/veeder-root-tls-350.html">Veeder-Root TLS-350 Alarm Codes</a>
+        <a href="/droptubebuilder/reference/veeder-root-tls-450.html">Veeder-Root TLS-450 Alarm Codes</a>
+        <a href="/droptubebuilder/reference/veeder-root-tls-450-plus.html">Veeder-Root TLS-450 PLUS Alarm Codes</a>
+        <a href="/droptubebuilder/reference/veeder-root-tls4.html">Veeder-Root TLS4 and TLS-4i Alarm Codes</a>
+        <a href="/droptubebuilder/reference/wayne-ovation.html">Wayne Ovation Dispenser Error Codes</a>
+      </div>
+      <div class="refCross">
+        <strong>Field references for other trades</strong>
+        <a href="/loopwatt/reference/">Fire alarm</a>
+        <a href="/fieldwatt/reference/">Solar PV</a>
+        <a href="/plugwatt/reference/">EV charging</a>
+        <a href="/storewatt/reference/">Battery storage</a>
+        <a href="/rackwatt/reference/">Data center</a>
+      </div>
+      <div class="refCta">
+        <strong>These notes come from DropTubeBuilder</strong>
+        <p>Reference notes from DropTubeBuilder, the offline field tool for fuel system technicians who cut overfill drop tubes, build tank charts and chase dispenser faults. It works with no cell signal, because the sites do not have any.</p>
+        <a class="btn" href="https://apps.apple.com/us/app/id6740597739">Get DropTubeBuilder on the App Store</a>
+      </div>
+      <p class="mt-3" style="font-size:.85em;color:#475569">These notes are a field aid, not a substitute for the governing codes, the stamped drawings, the authority having jurisdiction, or manufacturer manuals. Verify against the current documentation for your installed equipment.</p>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="container">
+      <div>© 2026 ThrasherApps.com</div>
+      <div class="mt-2">
+        <a href="/droptubebuilder/">DropTubeBuilder</a> ·
+        <a href="/droptubebuilder/privacy.html">Privacy</a> ·
+        <a href="/droptubebuilder/terms.html">Terms</a> ·
+        <a href="/droptubebuilder/support.html">Support</a>
+      </div>
+    </div>
+  </footer>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b89f3a0b9dd94ecb991c6e31aae799f8"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
