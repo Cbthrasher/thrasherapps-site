@@ -98,7 +98,7 @@ def top(text):
 
 
 # Set True once DropTube 1.4.2 (CFN and FuelMaster in the app) is live on the App Store, then rerun.
-IN_APP_142 = False
+IN_APP_142 = True
 if IN_APP_142:
     TOP = top("The same Gasboy checklists are in DropTubeBuilder's Error Codes library, next to Gilbarco, Wayne, "
               "Veeder-Root, Franklin and FuelMaster, and they work with no signal. Searchable by code number or keyword.")
