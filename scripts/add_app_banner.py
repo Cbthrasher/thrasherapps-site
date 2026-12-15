@@ -19,6 +19,7 @@ APPS = {
     "paidup": "6785131011", "pausemeno": "6785331336", "sideworktax": "6782625305", "lavadash": "6742521742",
     "blockthrasher": "6746172717", "plainread": "6824189689", "plainqr": "6821741458", "headpainjournal": "6785294370",
     "streakquest": "6743329674",
+    "usttester": "6834855611",
 }
 
 
