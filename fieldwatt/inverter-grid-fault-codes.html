@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-itunes-app" content="app-id=6787932579" />
+  <title>Inverter Grid Fault Codes: Overvoltage, Undervoltage, Frequency Trips | FieldWatt</title>
+  <meta name="description" content="Solar inverter grid faults explained: grid overvoltage, undervoltage, overfrequency and underfrequency trips, what grid code settings are, and how to tell a utility event from an inverter problem." />
+  <link rel="canonical" href="https://thrasherapps.com/fieldwatt/inverter-grid-fault-codes.html" />
+  <meta property="og:title" content="Inverter Grid Fault Codes: Overvoltage, Undervoltage, Frequency Trips | FieldWatt" />
+  <meta property="og:description" content="Solar inverter grid faults explained: grid overvoltage, undervoltage, overfrequency and underfrequency trips, what grid code settings are, and how to tell a utility event from an inverter problem." />
+  <meta property="og:url" content="https://thrasherapps.com/fieldwatt/inverter-grid-fault-codes.html" />
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    .ans{max-width:760px}
+    .ansLead{font-size:1.08em;background:#EFF6FF;border:1px solid #BFDBFE;border-radius:12px;padding:16px 18px;margin:14px 0;color:#1E3A5F}
+    .ans h2{margin-top:28px}
+    .ans table{border-collapse:collapse;width:100%;margin:10px 0;font-variant-numeric:tabular-nums}
+    .ans td,.ans th{border:1px solid #E5E7EB;padding:8px 10px;text-align:left;vertical-align:top}
+    .ans th{background:#F8FAFC}
+    .tblWrap{overflow-x:auto}
+    .work{background:#F8FAFC;border:1px solid #E5E7EB;border-radius:12px;padding:14px 18px;font-variant-numeric:tabular-nums}
+    .work p{margin:4px 0}
+    .refCta{background:#0F172A;color:#fff;border-radius:12px;padding:18px;margin:24px 0}
+    .refCta a.btn{background:#007AFF;color:#fff;border:0}
+    .refCta p{color:#CBD5E1;margin:6px 0 12px}
+    .faq h3{font-size:1.02em;margin:18px 0 4px}
+    .crumb{font-size:.9em;color:#475569;margin-bottom:6px}
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is a grid fault on a solar inverter?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The inverter measured grid voltage or frequency outside its permitted window and disconnected, as IEEE 1547 and the interconnection agreement require. It is usually a utility event rather than an inverter failure."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why did every inverter on the plant trip at once?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A plant wide burst of grid faults at the same timestamp usually means a real utility event, a substation switching operation, or a plant controller setpoint excursion. Check with the control room and the utility before restarting units."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why did only one inverter trip on a grid fault?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A single unit tripping alone points at its own AC connection, breaker, terminations or voltage measurement, not the grid. Check that unit's AC run and compare its measured voltage against the point of connection."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does Sungrow code 002 mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Grid overvoltage. AC grid voltage rose above the protection window, so the unit disconnected per its grid code settings."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there an app with inverter grid fault codes that works offline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. FieldWatt for iPhone and iPad carries grid, insulation, DC voltage, temperature and communications fault families for central inverter brands in its free reference library, and it works with no signal."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "FieldWatt: Solar PV Toolkit",
+  "operatingSystem": "iOS",
+  "applicationCategory": "BusinessApplication",
+  "description": "A grid fault means the inverter measured AC voltage or frequency outside the window its grid code settings allow, and disconnected as IEEE 1547 and the interconnection agreement require. If every unit tripped at the same timestamp, it was the grid, not the inverters.",
+  "url": "https://thrasherapps.com/fieldwatt/",
+  "downloadUrl": "https://apps.apple.com/us/app/id6787932579",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ThrasherApps",
+    "url": "https://thrasherapps.com/"
+  }
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/">ThrasherApps</a>
+      <nav class="nav-links">
+        <a href="/">Home</a>
+        <a href="/apps.html">Apps</a>
+        <a href="/fieldwatt/">FieldWatt</a>
+        <a href="/fieldwatt/support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container ans">
+      <div class="crumb"><a href="/fieldwatt/">FieldWatt</a></div>
+      <h1 class="h2">Inverter grid faults: voltage and frequency trips</h1>
+      <div class="ansLead"><strong>Short answer:</strong> A grid fault means the inverter measured AC voltage or frequency outside the window its grid code settings allow, and disconnected as IEEE 1547 and the interconnection agreement require. If every unit tripped at the same timestamp, it was the grid, not the inverters.</div>
+      <h2>All grid fault codes on this page</h2>
+      <div class="tblWrap"><table><tr><th>Code</th><th>What it means</th><th>Severity</th></tr><tr><td><a href="#c0"><strong>Sungrow 002</strong></a></td><td>Grid overvoltage</td><td>Information</td></tr><tr><td><a href="#c1"><strong>Sungrow 004</strong></a></td><td>Grid undervoltage</td><td>Information</td></tr><tr><td><a href="#c2"><strong>Sungrow 014</strong></a></td><td>Grid overfrequency</td><td>Information</td></tr><tr><td><a href="#c3"><strong>Sungrow 015</strong></a></td><td>Grid underfrequency</td><td>Information</td></tr><tr><td><a href="#c4"><strong>Ingeteam 0002H</strong></a></td><td>Grid voltage out of range</td><td>Caution</td></tr><tr><td><a href="#c5"><strong>Ingeteam 0001H</strong></a></td><td>Grid frequency out of range</td><td>Caution</td></tr></table></div>
+      <h2>Grid or inverter? Check the timestamps first</h2>
+      <p>Inverters must disconnect when grid voltage or frequency leaves the protection window, per IEEE 1547 and the interconnection agreement. A plant wide burst of grid faults at the same timestamp usually means a real utility event, a substation switching operation, or a plant controller setpoint excursion rather than an inverter problem. A single unit tripping alone points at its own AC connection, breaker, or measurement.</p>
+      <p><strong>Safe response:</strong> Compare timestamps across the block before touching anything. If the whole plant tripped together, check with the control room and the utility before restarting units.</p>
+      <p style="font-size:.9em;color:#475569">Ride through settings are site specific. Verify against the interconnection agreement and protection settings file.</p>
+      <h2>What "grid code" means on an inverter</h2>
+      <p>The grid code is the set of protection settings the utility requires at the point of interconnection: the voltage and frequency limits, how long the inverter must ride through a sag or swell before it trips, and how it responds to frequency changes. The inverter enforces those settings. A trip that looks too sensitive is a settings question for the interconnection agreement, not a reason to widen limits on site.</p>
+      <h2>What each code means and what to check</h2>
+      <h3 id="c0">Sungrow 002: Grid overvoltage</h3>
+      <p>AC grid voltage rose above the protection window, so the unit disconnected per its grid code settings. Plant wide occurrences point to a utility event or a plant controller reactive power or voltage setpoint problem. A single unit alone points to its AC connection or local measurement.</p>
+      <p><strong>Safe response</strong></p>
+      <p>Compare timestamps across units and check plant controller voltage setpoints before restarting. Coordinate with the control room.</p>
+      <p style="font-size:.9em;color:#475569">Sungrow code numbering varies by model line and firmware. Verify against the manual for the installed model.</p>
+      <h3 id="c1">Sungrow 004: Grid undervoltage</h3>
+      <p>AC grid voltage fell below the protection window. During real grid disturbances the ride through function should carry the unit through short sags; a disconnect means the sag exceeded the configured ride through envelope, or ride through settings are wrong for the site.</p>
+      <p><strong>Safe response</strong></p>
+      <p>Check whether neighboring units logged the same event. Review ride through settings against the interconnection agreement if trips seem too sensitive.</p>
+      <p style="font-size:.9em;color:#475569">Sungrow code numbering varies by model line and firmware. Verify against the manual for the installed model.</p>
+      <h3 id="c2">Sungrow 014: Grid overfrequency</h3>
+      <p>Grid frequency rose above the permitted band. Overfrequency events are system wide by nature: if one unit logs it, every unit and the substation relays should have seen it too. A lone unit reporting frequency trips has a measurement or settings problem.</p>
+      <p><strong>Safe response</strong></p>
+      <p>Correlate with substation relay records and the plant controller event log before treating the inverter as faulty.</p>
+      <p style="font-size:.9em;color:#475569">Sungrow code numbering varies by model line and firmware. Verify against the manual for the installed model.</p>
+      <h3 id="c3">Sungrow 015: Grid underfrequency</h3>
+      <p>Grid frequency fell below the permitted band, indicating generation loss somewhere on the system. Units should ride through per the site grid code settings and may be asked for frequency response by the plant controller.</p>
+      <p><strong>Safe response</strong></p>
+      <p>Correlate across the plant and with the utility. Verify frequency ride through and response settings if units disconnect during events they should ride through.</p>
+      <p style="font-size:.9em;color:#475569">Sungrow code numbering varies by model line and firmware. Verify against the manual for the installed model.</p>
+      <h3 id="c4">Ingeteam 0002H: Grid voltage out of range</h3>
+      <p>Measured grid voltage left the permitted window. Like the frequency alarm this is usually external, but a single unit tripping alone can indicate a connection problem on that unit&#x27;s AC run.</p>
+      <p><strong>Safe response</strong></p>
+      <p>Correlate across the plant first, because one unit alone means something different from all of them. Check AC side connections, terminations and torque at the inverter and at the transformer. Measure grid voltage at the point of connection and compare it against the configured window. Check for a loose or high resistance connection heating under load, which raises local voltage drop. Check transformer tap settings if one unit or one skid is consistently different. Do not widen the window to silence it.</p>
+      <p style="font-size:.9em;color:#475569">Verify against the current Ingeteam Ingecon Sun manual for the installed model and firmware. Ingeteam reports alarms as hexadecimal bit flags, so more than one may be active at once.</p>
+      <h3 id="c5">Ingeteam 0001H: Grid frequency out of range</h3>
+      <p>The inverter shut down because measured grid frequency left its permitted window. On a utility scale plant this is usually the grid doing something rather than the inverter failing, and it should appear across multiple units at the same timestamp.</p>
+      <p><strong>Safe response</strong></p>
+      <p>Correlate the timestamp across every inverter on the plant before touching anything; a single unit tripping alone points at the unit, all units tripping together points at the grid. Check the AC side connections and terminations at the inverter. Confirm grid frequency at the point of connection against the permitted window in the settings. Check whether the utility logged an event at that time. Do not widen the trip window to stop the alarm, since those limits are set by the interconnection agreement.</p>
+      <p style="font-size:.9em;color:#475569">Verify against the current Ingeteam Ingecon Sun manual for the installed model and firmware. Ingeteam reports alarms as hexadecimal bit flags, so more than one may be active at once.</p>
+      <h2>Free in FieldWatt, offline</h2>
+      <p>These notes come from the reference library inside FieldWatt, the offline iPhone and iPad toolkit for utility scale solar technicians. The library is free in the app, with no account, and it works with no signal, which is where most of these codes show up.</p>
+
+      <div class="refCta">
+        <strong>Carry the grid fault codes on site, with no signal</strong>
+        <p>FieldWatt keeps the codes, the checks in order, and the safety notes on your phone. No account, no ads, no tracking.</p>
+        <a class="btn" href="https://apps.apple.com/us/app/id6787932579">Get FieldWatt on the App Store</a>
+      </div>
+      <h2>Questions people ask</h2>
+      <div class="faq">
+        <h3>What is a grid fault on a solar inverter?</h3>
+        <p>The inverter measured grid voltage or frequency outside its permitted window and disconnected, as IEEE 1547 and the interconnection agreement require. It is usually a utility event rather than an inverter failure.</p>
+        <h3>Why did every inverter on the plant trip at once?</h3>
+        <p>A plant wide burst of grid faults at the same timestamp usually means a real utility event, a substation switching operation, or a plant controller setpoint excursion. Check with the control room and the utility before restarting units.</p>
+        <h3>Why did only one inverter trip on a grid fault?</h3>
+        <p>A single unit tripping alone points at its own AC connection, breaker, terminations or voltage measurement, not the grid. Check that unit&#x27;s AC run and compare its measured voltage against the point of connection.</p>
+        <h3>What does Sungrow code 002 mean?</h3>
+        <p>Grid overvoltage. AC grid voltage rose above the protection window, so the unit disconnected per its grid code settings.</p>
+        <h3>Is there an app with inverter grid fault codes that works offline?</h3>
+        <p>Yes. FieldWatt for iPhone and iPad carries grid, insulation, DC voltage, temperature and communications fault families for central inverter brands in its free reference library, and it works with no signal.</p>
+      </div>
+      <p class="mt-3" style="font-size:.85em;color:#475569">FieldWatt is a field aid, not a substitute for the manufacturer&#x27;s manual, the governing codes, or the authority having jurisdiction. Codes, wording and menus change by model and firmware; the manual for the installed equipment governs. grid fault is a trademark of its owner. ThrasherApps is not affiliated with, endorsed by, or sponsored by grid fault.</p>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="container">
+      <div>© 2026 ThrasherApps.com</div>
+      <div class="mt-2">
+        <a href="/fieldwatt/">FieldWatt</a> ·
+        <a href="/fieldwatt/privacy.html">Privacy</a> ·
+        <a href="/fieldwatt/terms.html">Terms</a> ·
+        <a href="/fieldwatt/support.html">Support</a>
+      </div>
+    </div>
+  </footer>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b89f3a0b9dd94ecb991c6e31aae799f8"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
