@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-itunes-app" content="app-id=6740597739" />
+  <title>Veeder-Root Probe Out Alarm: Causes and Fix (TLS-350, TLS-450, TLS4)</title>
+  <meta name="description" content="What a Veeder-Root Probe Out alarm means and what to check, in order: sump junction box and splices, the probe cable, the console module, probe setup, then swap tests, plus the TLS-450PLUS limits for cable length, ground and polarity." />
+  <link rel="canonical" href="https://thrasherapps.com/droptubebuilder/reference/veeder-root-probe-out-alarm.html" />
+  <meta property="og:title" content="Veeder-Root Probe Out Alarm: Causes and Fix (TLS-350, TLS-450, TLS4)" />
+  <meta property="og:description" content="What a Veeder-Root Probe Out alarm means and what to check, in order: sump junction box and splices, the probe cable, the console module, probe setup, then swap tests, plus the TLS-450PLUS limits for cable length, ground and polarity." />
+  <meta property="og:url" content="https://thrasherapps.com/droptubebuilder/reference/veeder-root-probe-out-alarm.html" />
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    .refEntry{background:#fff;border:1px solid #E5E7EB;border-radius:12px;padding:16px 18px;margin:16px 0}
+    .refEntry h2{margin:0 0 6px 0;font-size:1.15em}
+    .ansLead{font-size:1.06em;background:#EFF6FF;border:1px solid #BFDBFE;border-radius:12px;padding:16px 18px;margin:14px 0;color:#1E3A5F}
+    .steps{margin:8px 0 0 0;padding-left:1.4em}
+    .steps li{margin:8px 0;line-height:1.5}
+    .refCta{background:#0F172A;color:#fff;border-radius:12px;padding:18px;margin:24px 0}
+    .refCta a.btn{background:#007AFF;color:#fff;border:0}
+    .refCta p{color:#CBD5E1;margin:6px 0 12px}
+    .refSiblings{background:#fff;border:1px solid #E5E7EB;border-radius:12px;padding:14px 18px;margin:16px 0}
+    .refSiblings strong{display:block;font-size:.78em;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#475569;margin-bottom:6px}
+    .refSiblings a{display:inline-block;margin:3px 14px 3px 0;font-size:.92em}
+    .crumb{font-size:.9em;color:#475569;margin-bottom:6px}
+  </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What causes a Probe Out alarm on a Veeder-Root console?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The console has lost a probe, a hardware failure in the probe or in the wiring between the probe and the console. The most common cause is water intrusion, corrosion or loose terminations at the console or at the junction box in the sump."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the tank monitored while a probe is out?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The tank has no automatic release detection until the probe is back. Stick the tank manually while it is out and record the gap in monitoring."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to troubleshoot a Veeder-Root Probe Out Alarm",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Check the wiring at the console and at the junction box in the sump for water intrusion, corrosion and loose terminations, which is the most common cause."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Check the probe cable for damage, including anything crushed by a sump lid or cut during other work."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Check the console module for that position and whether other positions on the same module are also out, which points at the module rather than the probe."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Confirm the probe setup has not been lost."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Move the probe to a known good position, or a known good probe to this one, to separate a field fault from a probe fault."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Stick the tank manually while it is out and record the gap in monitoring."
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/">ThrasherApps</a>
+      <nav class="nav-links">
+        <a href="/">Home</a>
+        <a href="/apps.html">Apps</a>
+        <a href="/droptubebuilder/">DropTubeBuilder</a>
+        <a href="/droptubebuilder/reference/">Reference</a>
+        <a href="/droptubebuilder/support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container" style="max-width:820px">
+      <div class="crumb"><a href="/droptubebuilder/reference/">DropTubeBuilder reference</a> &rsaquo; Veeder-Root</div>
+      <h1 class="h2">Veeder-Root Probe Out Alarm</h1>
+      <p class="ansLead"><strong>What it means:</strong> The console has lost a probe, which the manufacturer attributes to a hardware failure in the probe or in the wiring between the probe and the console. The tank has no automatic release detection until it is back.</p>
+
+      <div class="refEntry"><h2>What to check, in order</h2>
+        <ol class="steps">
+          <li>Check the wiring at the console and at the junction box in the sump for water intrusion, corrosion and loose terminations, which is the most common cause.</li>
+          <li>Check the probe cable for damage, including anything crushed by a sump lid or cut during other work.</li>
+          <li>Check the console module for that position and whether other positions on the same module are also out, which points at the module rather than the probe.</li>
+          <li>Confirm the probe setup has not been lost.</li>
+          <li>Move the probe to a known good position, or a known good probe to this one, to separate a field fault from a probe fault.</li>
+          <li>Stick the tank manually while it is out and record the gap in monitoring.</li>
+        </ol>
+      </div>
+      <div class="refEntry"><h2>Extra checks from the TLS-450PLUS guide</h2>
+        <ol class="steps">
+          <li>Confirm the probe is less than 1000 feet from the console.</li>
+          <li>Check the console ground, at least a 12 AWG conductor reading under 1 ohm to a known good ground, and that the console is on its own breaker.</li>
+          <li>Check polarity, black to the probe module negative and white to positive, since a reversed probe shows up as a liquid sensor.</li>
+          <li>Open the junction box and confirm the splices are in hard Veeder-Root epoxy packs with no water inside, because corroded splices cause Probe Out.</li>
+        </ol>
+      </div>
+
+      <div class="refEntry"><h2>Silencing it does not clear it</h2>
+        <p>Acknowledging the alarm at the console only stops the beeper. It stays on the active alarm report until the cause is fixed. <a href="/droptubebuilder/reference/how-to-clear-veeder-root-alarm.html">How to acknowledge and clear a Veeder-Root alarm</a>.</p>
+      </div>
+
+      <div class="refEntry"><h2>What causes a Probe Out alarm on a Veeder-Root console?</h2><p>The console has lost a probe, a hardware failure in the probe or in the wiring between the probe and the console. The most common cause is water intrusion, corrosion or loose terminations at the console or at the junction box in the sump.</p></div>
+      <div class="refEntry"><h2>Is the tank monitored while a probe is out?</h2><p>No. The tank has no automatic release detection until the probe is back. Stick the tank manually while it is out and record the gap in monitoring.</p></div>
+
+      <div class="refSiblings">
+        <strong>Every alarm on these consoles, with the checks in order</strong>
+        <a href="/droptubebuilder/reference/veeder-root-tls-300.html">TLS-300 alarm codes</a> <a href="/droptubebuilder/reference/veeder-root-tls-350.html">TLS-350 alarm codes</a> <a href="/droptubebuilder/reference/veeder-root-tls-450.html">TLS-450 alarm codes</a> <a href="/droptubebuilder/reference/veeder-root-tls-450-plus.html">TLS-450 PLUS alarm codes</a> <a href="/droptubebuilder/reference/veeder-root-tls4.html">TLS4 / TLS-4i alarm codes</a>
+      </div>
+      <div class="refSiblings">
+        <strong>Related alarms</strong>
+        <a href="/droptubebuilder/reference/veeder-root-csld-rate-increase-warning.html">CSLD Rate Increase Warning</a> <a href="/droptubebuilder/reference/how-to-clear-veeder-root-alarm.html">How to clear a Veeder-Root alarm</a>
+      </div>
+      <div class="refCta">
+        <strong>These notes come from DropTubeBuilder</strong>
+        <p>Every Veeder-Root, Gilbarco, Wayne and Franklin code in the app, with the checks in order, plus tank charts and drop tube cuts. It works with no cell signal, because the sites do not have any.</p>
+        <a class="btn" href="https://apps.apple.com/us/app/id6740597739">Get DropTubeBuilder on the App Store</a>
+      </div>
+      <p style="font-size:.85em;color:#475569">Written by a fuel systems technician with 25 years in the field, from Veeder-Root's warnings and alarms troubleshooting guides. ThrasherApps is not affiliated with Veeder-Root; Veeder-Root and TLS are its trademarks. These notes are a field aid, not a substitute for the manufacturer's manuals or your state's rules.</p>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="container">
+      <div>© 2026 ThrasherApps.com</div>
+      <div class="mt-2">
+        <a href="/droptubebuilder/">DropTubeBuilder</a> ·
+        <a href="/droptubebuilder/privacy.html">Privacy</a> ·
+        <a href="/droptubebuilder/terms.html">Terms</a> ·
+        <a href="/droptubebuilder/support.html">Support</a>
+      </div>
+    </div>
+  </footer>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b89f3a0b9dd94ecb991c6e31aae799f8"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
